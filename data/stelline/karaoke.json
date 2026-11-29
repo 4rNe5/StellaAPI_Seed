@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/karaoke/songs",
- "fetchedAt": "2026-11-29T00:04:07.183Z",
+ "fetchedAt": "2026-11-29T20:15:05.179Z",
  "data": {
   "members": [
    {
@@ -4054,8 +4054,21 @@
     "title": "BUMPA",
     "titleAlt": "",
     "tj": "64732"
+   },
+   {
+    "artist": "토키노 메리",
+    "category": "cover",
+    "id": 1109,
+    "ky": "44103",
+    "members": [
+     "토키노 메리"
+    ],
+    "section": "solo",
+    "title": "시간의 비, 최종전쟁 (時ノ雨、最終戦争)",
+    "titleAlt": "시간의비최종전쟁",
+    "tj": "28650"
    }
   ],
-  "updatedAt": "2026-11-08 18:53:57"
+  "updatedAt": "2026-11-29 17:59:32"
  }
 }
