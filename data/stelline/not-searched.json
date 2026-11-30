@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-11-30T04:09:19.251Z",
+ "fetchedAt": "2026-11-30T12:11:01.751Z",
  "data": {
   "all_songs": [
    {
@@ -114,12 +114,12 @@
   "recent": [
    {
     "query": "나나 deja vu",
-    "searched_time": 1795968494,
+    "searched_time": 1796026077,
     "video_id": "KmH0RhhenzE"
    },
    {
     "query": "나나 drivers license",
-    "searched_time": 1795968521,
+    "searched_time": 1796026103,
     "video_id": "SUJm8SX87DY"
    },
    {
@@ -139,7 +139,7 @@
    },
    {
     "query": "리제 괴수의꽃노래",
-    "searched_time": 1795968683,
+    "searched_time": 1796026264,
     "video_id": "yCVZq40vqLk"
    },
    {
@@ -149,12 +149,12 @@
    },
    {
     "query": "리제 프로포즈",
-    "searched_time": 1795968467,
+    "searched_time": 1796026053,
     "video_id": "icR-Tg7YZwY"
    },
    {
     "query": "리코 밤을 달리다",
-    "searched_time": 1795968573,
+    "searched_time": 1796026155,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -174,22 +174,22 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1795968630,
+    "searched_time": 1796026210,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1795968658,
+    "searched_time": 1796026236,
     "video_id": "zQp6ZZAT6ew"
    },
    {
     "query": "유니 오네가이달링",
-    "searched_time": 1795968602,
+    "searched_time": 1796026182,
     "video_id": "bRa_zAaaCCE"
    },
    {
     "query": "유즈하 리코 밤을 달리다",
-    "searched_time": 1795968711,
+    "searched_time": 1796026290,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -198,6 +198,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1795997528
+  "searched_time": 1796026330
  }
 }
