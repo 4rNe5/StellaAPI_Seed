@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-11-30T12:11:01.751Z",
+ "fetchedAt": "2026-11-30T20:15:19.852Z",
  "data": {
   "all_songs": [
    {
@@ -91,6 +91,11 @@
     "video_id": "5uOxZswwBx4"
    },
    {
+    "fallback_query": "시부키 나나 울려퍼져라 cover",
+    "query": "시부키 나나 울려퍼져라",
+    "video_id": "6gEc7lUi6xs"
+   },
+   {
     "fallback_query": "아카네 리제 바니걸 cover",
     "query": "아카네 리제 바니걸",
     "video_id": "SIBtVNjRois"
@@ -124,12 +129,12 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1795997267,
+    "searched_time": 1796054843,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1795997294,
+    "searched_time": 1796054872,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -144,7 +149,7 @@
    },
    {
     "query": "리제 발묘",
-    "searched_time": 1795997319,
+    "searched_time": 1796054898,
     "video_id": "R_B4tmy2DVA"
    },
    {
@@ -164,12 +169,12 @@
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1795997344,
+    "searched_time": 1796054923,
     "video_id": "SiBzI2htX2o"
    },
    {
     "query": "메리 도쿄테디베어",
-    "searched_time": 1795997371,
+    "searched_time": 1796054950,
     "video_id": "rKQptWhAvO0"
    },
    {
@@ -194,10 +199,10 @@
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1795997439,
+    "searched_time": 1796055018,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796026330
+  "searched_time": 1796055105
  }
 }
