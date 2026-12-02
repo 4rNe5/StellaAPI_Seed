@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-01T12:09:29.158Z",
+ "fetchedAt": "2026-12-02T04:09:17.458Z",
  "data": {
   "all_songs": [
    {
@@ -119,22 +119,22 @@
   "recent": [
    {
     "query": "나나 deja vu",
-    "searched_time": 1796083674,
+    "searched_time": 1796141267,
     "video_id": "KmH0RhhenzE"
    },
    {
     "query": "나나 drivers license",
-    "searched_time": 1796083700,
+    "searched_time": 1796141292,
     "video_id": "SUJm8SX87DY"
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796112490,
+    "searched_time": 1796170078,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796112519,
+    "searched_time": 1796170103,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -144,22 +144,22 @@
    },
    {
     "query": "리제 괴수의꽃노래",
-    "searched_time": 1796083856,
+    "searched_time": 1796141441,
     "video_id": "yCVZq40vqLk"
    },
    {
     "query": "리제 발묘",
-    "searched_time": 1796112545,
+    "searched_time": 1796170128,
     "video_id": "R_B4tmy2DVA"
    },
    {
     "query": "리제 프로포즈",
-    "searched_time": 1796083650,
+    "searched_time": 1796141241,
     "video_id": "icR-Tg7YZwY"
    },
    {
     "query": "리코 밤을 달리다",
-    "searched_time": 1796083754,
+    "searched_time": 1796141338,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -169,40 +169,40 @@
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1796112571,
+    "searched_time": 1796170155,
     "video_id": "SiBzI2htX2o"
    },
    {
     "query": "메리 도쿄테디베어",
-    "searched_time": 1796112600,
+    "searched_time": 1796170179,
     "video_id": "rKQptWhAvO0"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796083804,
+    "searched_time": 1796141388,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796083829,
+    "searched_time": 1796141414,
     "video_id": "zQp6ZZAT6ew"
    },
    {
     "query": "유니 오네가이달링",
-    "searched_time": 1796083779,
+    "searched_time": 1796141362,
     "video_id": "bRa_zAaaCCE"
    },
    {
     "query": "유즈하 리코 밤을 달리다",
-    "searched_time": 1796083884,
+    "searched_time": 1796141468,
     "video_id": "lBtlpVXmbYY"
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1796112665,
+    "searched_time": 1796170246,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796112754
+  "searched_time": 1796170333
  }
 }
