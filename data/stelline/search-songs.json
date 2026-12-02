@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-02T04:09:17.151Z",
+ "fetchedAt": "2026-12-02T12:10:33.956Z",
  "data": [
   {
    "checked_at": 1796025620,
@@ -24,14 +24,14 @@
    "video_id": "H4T4ihraPic"
   },
   {
-   "checked_at": 1796141267,
+   "checked_at": 1796198896,
    "fallback_query": null,
    "query": "나나 deja vu",
    "state": "blocked",
    "video_id": "KmH0RhhenzE"
   },
   {
-   "checked_at": 1796141292,
+   "checked_at": 1796198922,
    "fallback_query": null,
    "query": "나나 drivers license",
    "state": "blocked",
@@ -220,10 +220,10 @@
    "video_id": "Zetk77I6_s8"
   },
   {
-   "checked_at": 1796141312,
-   "fallback_query": "나나 희극 cover",
+   "checked_at": 1796198950,
+   "fallback_query": null,
    "query": "나나 희극",
-   "state": "cover_only",
+   "state": "blocked",
    "video_id": "gkmnG2pWzys"
   },
   {
@@ -297,10 +297,10 @@
    "video_id": "naWmFCbwi3M"
   },
   {
-   "checked_at": 1796141441,
-   "fallback_query": null,
+   "checked_at": 1796199048,
+   "fallback_query": "리제 괴수의꽃노래 cover",
    "query": "리제 괴수의꽃노래",
-   "state": "blocked",
+   "state": "cover_only",
    "video_id": "yCVZq40vqLk"
   },
   {
@@ -339,7 +339,7 @@
    "video_id": "CyOAmEihVHs"
   },
   {
-   "checked_at": 1793980820,
+   "checked_at": 1796198420,
    "fallback_query": null,
    "query": "리제 로스트원의호곡",
    "state": "visible",
@@ -500,7 +500,7 @@
    "video_id": "pKPPV1RMk-c"
   },
   {
-   "checked_at": 1796141241,
+   "checked_at": 1796198870,
    "fallback_query": null,
    "query": "리제 프로포즈",
    "state": "blocked",
@@ -619,10 +619,10 @@
    "video_id": "Tejq1P1TF-M"
   },
   {
-   "checked_at": 1796141338,
+   "checked_at": 1796198627,
    "fallback_query": null,
    "query": "리코 밤을 달리다",
-   "state": "blocked",
+   "state": "visible",
    "video_id": "lBtlpVXmbYY"
   },
   {
@@ -857,7 +857,7 @@
    "video_id": "ItUC9TPcb08"
   },
   {
-   "checked_at": 1796140902,
+   "checked_at": 1796198503,
    "fallback_query": null,
    "query": "린 toxic till the end",
    "state": "visible",
@@ -1116,7 +1116,7 @@
    "video_id": "7gYDCoiV7cc"
   },
   {
-   "checked_at": 1796141488,
+   "checked_at": 1796199092,
    "fallback_query": "마시로 린 메이드지상주의 cover",
    "query": "마시로 린 메이드지상주의",
    "state": "cover_only",
@@ -1270,7 +1270,7 @@
    "video_id": "5kTp7SQCR_Y"
   },
   {
-   "checked_at": 1796141388,
+   "checked_at": 1796199004,
    "fallback_query": null,
    "query": "스텔라이브 twinkle",
    "state": "blocked",
@@ -1361,7 +1361,7 @@
    "video_id": "QbSMSvVMHqU"
   },
   {
-   "checked_at": 1796170052,
+   "checked_at": 1796199133,
    "fallback_query": "시부키 나나 울려퍼져라 cover",
    "query": "시부키 나나 울려퍼져라",
    "state": "cover_only",
@@ -1431,7 +1431,7 @@
    "video_id": "30dd8K_i-38"
   },
   {
-   "checked_at": 1796141414,
+   "checked_at": 1796199028,
    "fallback_query": null,
    "query": "시부키 모시모시",
    "state": "blocked",
@@ -1487,14 +1487,14 @@
    "video_id": "yA25-F9SJh0"
   },
   {
-   "checked_at": 1793980860,
+   "checked_at": 1796198461,
    "fallback_query": null,
    "query": "시부키 혁명도중",
    "state": "visible",
    "video_id": "3Xf1Wt7Z-RY"
   },
   {
-   "checked_at": 1796141508,
+   "checked_at": 1796199113,
    "fallback_query": "아카네 리제 바니걸 cover",
    "query": "아카네 리제 바니걸",
    "state": "cover_only",
@@ -1627,7 +1627,7 @@
    "video_id": "_iNHQuaKuig"
   },
   {
-   "checked_at": 1796141362,
+   "checked_at": 1796198977,
    "fallback_query": null,
    "query": "유니 오네가이달링",
    "state": "blocked",
@@ -1683,7 +1683,7 @@
    "video_id": "CbuiRlGeA-g"
   },
   {
-   "checked_at": 1796141468,
+   "checked_at": 1796199072,
    "fallback_query": null,
    "query": "유즈하 리코 밤을 달리다",
    "state": "blocked",
@@ -2061,7 +2061,7 @@
    "video_id": "Sj51pWOnW1o"
   },
   {
-   "checked_at": 1793980840,
+   "checked_at": 1796198441,
    "fallback_query": null,
    "query": "후야 letters to me",
    "state": "visible",
@@ -2376,7 +2376,7 @@
    "video_id": "9hLbsRU2neM"
   },
   {
-   "checked_at": 1793980962,
+   "checked_at": 1796198482,
    "fallback_query": null,
    "query": "히요리 유령이되고싶어",
    "state": "visible",
