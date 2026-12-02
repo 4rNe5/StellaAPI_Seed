@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-02T15:19:54.352Z",
+ "fetchedAt": "2026-12-02T20:16:39.679Z",
  "data": {
   "all_songs": [
    {
@@ -34,10 +34,6 @@
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
     "video_id": "SiBzI2htX2o"
-   },
-   {
-    "query": "메리 도쿄테디베어",
-    "video_id": "rKQptWhAvO0"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -80,6 +76,11 @@
     "fallback_query": "리코 마시로 악마가아닌걸 cover",
     "query": "리코 마시로 악마가아닌걸",
     "video_id": "xKA5wKYMFhM"
+   },
+   {
+    "fallback_query": "리코 밤을 달리다 cover",
+    "query": "리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
    },
    {
     "fallback_query": "마시로 린 메이드지상주의 cover",
@@ -125,12 +126,12 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796170078,
+    "searched_time": 1796227659,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796170103,
+    "searched_time": 1796227685,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -145,7 +146,7 @@
    },
    {
     "query": "리제 발묘",
-    "searched_time": 1796170128,
+    "searched_time": 1796227713,
     "video_id": "R_B4tmy2DVA"
    },
    {
@@ -165,7 +166,7 @@
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1796170155,
+    "searched_time": 1796227741,
     "video_id": "SiBzI2htX2o"
    },
    {
@@ -195,10 +196,10 @@
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1796170246,
+    "searched_time": 1796227808,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796199133
+  "searched_time": 1796227918
  }
 }
