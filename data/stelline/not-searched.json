@@ -1,11 +1,15 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-03T12:11:19.916Z",
+ "fetchedAt": "2026-12-03T20:00:03.448Z",
  "data": {
   "all_songs": [
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
+   },
+   {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -76,7 +80,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796256710,
+    "searched_time": 1796314265,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -88,6 +92,11 @@
     "query": "리제 괴수의꽃노래",
     "searched_time": 1796141441,
     "video_id": "yCVZq40vqLk"
+   },
+   {
+    "query": "리제 바니걸",
+    "searched_time": 1796314310,
+    "video_id": "SIBtVNjRois"
    },
    {
     "query": "리제 발묘",
@@ -126,7 +135,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796256618,
+    "searched_time": 1796314176,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -145,6 +154,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796285477
+  "searched_time": 1796314310
  }
 }
