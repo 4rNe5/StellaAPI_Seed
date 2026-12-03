@@ -31,13 +31,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "메리 도쿄테디베어",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:46.911Z"
+      "checkedAt": "2026-12-03T20:11:52.473Z"
     },
     "karaoke": {
       "tj": "27324",
@@ -88,7 +88,7 @@
       "noResults": false,
       "query": "히요리 유령이되고싶어",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:25.423Z"
+      "checkedAt": "2026-12-03T20:14:28.371Z"
     },
     "karaoke": null,
     "stelline": {
@@ -131,12 +131,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 1,
+      "rank": 2,
       "fallbackRank": null,
       "noResults": false,
       "query": "랑 호랑풍류가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:27.117Z"
+      "checkedAt": "2026-12-03T20:14:30.487Z"
     },
     "karaoke": {
       "tj": "98701",
@@ -181,13 +181,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
-      "noResults": true,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
+      "noResults": false,
       "query": "토아 제육감",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:22.953Z"
+      "checkedAt": "2026-12-03T20:09:43.835Z"
     },
     "karaoke": {
       "tj": "68302",
@@ -238,7 +238,7 @@
       "noResults": false,
       "query": "린 아프리오리",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:27.984Z"
+      "checkedAt": "2026-12-03T20:14:31.362Z"
     },
     "karaoke": {
       "tj": "52856",
@@ -287,7 +287,7 @@
       "noResults": false,
       "query": "히나 loop in june",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:33.366Z"
+      "checkedAt": "2026-12-03T20:14:37.246Z"
     },
     "karaoke": null,
     "stelline": {
@@ -335,7 +335,7 @@
       "noResults": false,
       "query": "유니 오버라이드",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:41.700Z"
+      "checkedAt": "2026-12-03T20:14:44.663Z"
     },
     "karaoke": null,
     "stelline": {
@@ -383,7 +383,7 @@
       "noResults": false,
       "query": "린 불가행력",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:41.217Z"
+      "checkedAt": "2026-12-03T20:14:43.890Z"
     },
     "karaoke": {
       "tj": "52455",
@@ -435,7 +435,7 @@
       "noResults": true,
       "query": "히나 리코 소녀레이",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:32.174Z"
+      "checkedAt": "2026-12-03T20:09:53.620Z"
     },
     "karaoke": {
       "tj": "68106",
@@ -486,7 +486,7 @@
       "noResults": false,
       "query": "리제 심월과달의노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:23.878Z"
+      "checkedAt": "2026-12-03T20:10:35.369Z"
     },
     "karaoke": null,
     "stelline": {
@@ -534,7 +534,7 @@
       "noResults": false,
       "query": "리코 아이와나의바다",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:22.223Z"
+      "checkedAt": "2026-12-03T20:10:34.878Z"
     },
     "karaoke": {
       "tj": "76600",
@@ -586,7 +586,7 @@
       "noResults": true,
       "query": "나나 후야 오츠카레summer",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:18.825Z"
+      "checkedAt": "2026-12-03T20:09:41.704Z"
     },
     "karaoke": null,
     "stelline": {
@@ -634,7 +634,7 @@
       "noResults": false,
       "query": "타비 물떼새",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:46.542Z"
+      "checkedAt": "2026-12-03T20:14:48.606Z"
     },
     "karaoke": {
       "tj": "52504",
@@ -685,7 +685,7 @@
       "noResults": false,
       "query": "시부키 모시모시",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:38.276Z"
+      "checkedAt": "2026-12-03T20:10:02.249Z"
     },
     "karaoke": {
       "tj": "52546",
@@ -736,7 +736,7 @@
       "noResults": false,
       "query": "리코 라일락",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:44.579Z"
+      "checkedAt": "2026-12-03T20:14:46.185Z"
     },
     "karaoke": {
       "tj": "68461",
@@ -787,7 +787,7 @@
       "noResults": false,
       "query": "히나 아틀란티스소녀",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:25.192Z"
+      "checkedAt": "2026-12-03T20:10:37.572Z"
     },
     "karaoke": {
       "tj": "62841",
@@ -838,7 +838,7 @@
       "noResults": false,
       "query": "마시로 구르는 바위 네게 아침이 내린다",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:33.012Z"
+      "checkedAt": "2026-12-03T20:09:56.927Z"
     },
     "karaoke": {
       "tj": "68723",
@@ -889,7 +889,7 @@
       "noResults": false,
       "query": "타비 high hopes",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:41.945Z"
+      "checkedAt": "2026-12-03T20:10:52.662Z"
     },
     "karaoke": {
       "tj": "23388",
@@ -940,7 +940,7 @@
       "noResults": false,
       "query": "후야 푸른산호초",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:09.525Z"
+      "checkedAt": "2026-12-03T20:10:21.846Z"
     },
     "karaoke": {
       "tj": "27121",
@@ -992,7 +992,7 @@
       "noResults": false,
       "query": "마시로 시부키 네기꺼이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:31.100Z"
+      "checkedAt": "2026-12-03T20:10:42.326Z"
     },
     "karaoke": null,
     "stelline": {
@@ -1040,7 +1040,7 @@
       "noResults": false,
       "query": "나나 논블레스오브리주",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:09:52.087Z"
+      "checkedAt": "2026-12-03T20:09:24.311Z"
     },
     "karaoke": {
       "tj": null,
@@ -1091,7 +1091,7 @@
       "noResults": false,
       "query": "린 소녀레이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:04.844Z"
+      "checkedAt": "2026-12-03T20:15:06.593Z"
     },
     "karaoke": {
       "tj": "68106",
@@ -1142,7 +1142,7 @@
       "noResults": false,
       "query": "리제 미랫빛라이더",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:15.710Z"
+      "checkedAt": "2026-12-03T20:10:27.314Z"
     },
     "karaoke": null,
     "stelline": {
@@ -1184,13 +1184,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "나나 희극",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:09:55.610Z"
+      "checkedAt": "2026-12-03T20:09:26.141Z"
     },
     "karaoke": {
       "tj": "68601",
@@ -1242,7 +1242,7 @@
       "noResults": false,
       "query": "린 리코 우리 쓰레기 분리수거단",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:49.941Z"
+      "checkedAt": "2026-12-03T20:14:51.264Z"
     },
     "karaoke": null,
     "stelline": {
@@ -1288,7 +1288,7 @@
       "noResults": false,
       "query": "린 maid my way",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:26.114Z"
+      "checkedAt": "2026-12-03T20:10:38.953Z"
     },
     "karaoke": {
       "tj": "70674",
@@ -1337,7 +1337,7 @@
       "noResults": false,
       "query": "나나 hush trap",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:37.807Z"
+      "checkedAt": "2026-12-03T20:10:48.515Z"
     },
     "karaoke": {
       "tj": "70683",
@@ -1386,7 +1386,7 @@
       "noResults": false,
       "query": "시부키 베리베리스트로베리",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:01.064Z"
+      "checkedAt": "2026-12-03T20:15:03.420Z"
     },
     "karaoke": {
       "tj": "70682",
@@ -1435,7 +1435,7 @@
       "noResults": false,
       "query": "리코 악당주의보",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:44.699Z"
+      "checkedAt": "2026-12-03T20:14:46.815Z"
     },
     "karaoke": {
       "tj": "70676",
@@ -1486,7 +1486,7 @@
       "noResults": false,
       "query": "리코 서머타임레코드",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:58.421Z"
+      "checkedAt": "2026-12-03T20:15:00.315Z"
     },
     "karaoke": {
       "tj": "28208",
@@ -1537,7 +1537,7 @@
       "noResults": false,
       "query": "후야 booo",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:36.173Z"
+      "checkedAt": "2026-12-03T20:10:47.550Z"
     },
     "karaoke": {
       "tj": null,
@@ -1672,7 +1672,7 @@
       "noResults": false,
       "query": "시부키 친애하는소년이여",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:33.736Z"
+      "checkedAt": "2026-12-03T20:10:45.300Z"
     },
     "karaoke": {
       "tj": "52756",
@@ -1723,7 +1723,7 @@
       "noResults": false,
       "query": "린 물떼새",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:50.909Z"
+      "checkedAt": "2026-12-03T20:14:51.960Z"
     },
     "karaoke": {
       "tj": "52504",
@@ -1775,7 +1775,7 @@
       "noResults": false,
       "query": "나나 Loveit?",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:46.794Z"
+      "checkedAt": "2026-12-03T20:10:57.131Z"
     },
     "karaoke": {
       "tj": null,
@@ -1826,7 +1826,7 @@
       "noResults": false,
       "query": "타비 밤새도록널생각해",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:27.546Z"
+      "checkedAt": "2026-12-03T20:10:39.825Z"
     },
     "karaoke": {
       "tj": null,
@@ -1877,7 +1877,7 @@
       "noResults": false,
       "query": "타비 행운을빌어줘",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:40.053Z"
+      "checkedAt": "2026-12-03T20:10:50.939Z"
     },
     "karaoke": null,
     "stelline": {
@@ -1925,7 +1925,7 @@
       "noResults": false,
       "query": "리제 무대에서서",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:34.511Z"
+      "checkedAt": "2026-12-03T20:10:46.393Z"
     },
     "karaoke": {
       "tj": "52705",
@@ -1979,7 +1979,7 @@
       "noResults": false,
       "query": "유니버스 마음악보",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:57.782Z"
+      "checkedAt": "2026-12-03T20:14:57.864Z"
     },
     "karaoke": {
       "tj": "70321",
@@ -2030,7 +2030,7 @@
       "noResults": false,
       "query": "히나 내일또보자",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:29.099Z"
+      "checkedAt": "2026-12-03T20:10:41.581Z"
     },
     "karaoke": {
       "tj": null,
@@ -2081,7 +2081,7 @@
       "noResults": false,
       "query": "마시로 망상아스파탐",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:45.771Z"
+      "checkedAt": "2026-12-03T20:10:56.455Z"
     },
     "karaoke": {
       "tj": null,
@@ -2135,7 +2135,7 @@
       "noResults": false,
       "query": "클리셰 유성우",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:54.358Z"
+      "checkedAt": "2026-12-03T20:14:55.464Z"
     },
     "karaoke": {
       "tj": "52339",
@@ -2188,7 +2188,7 @@
       "noResults": true,
       "query": "리코 마시로 악마가아닌걸",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:14.623Z"
+      "checkedAt": "2026-12-03T20:09:40.298Z"
     },
     "karaoke": {
       "tj": null,
@@ -2239,7 +2239,7 @@
       "noResults": false,
       "query": "히나 춘수",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:56.217Z"
+      "checkedAt": "2026-12-03T20:14:57.243Z"
     },
     "karaoke": {
       "tj": "68207",
@@ -2341,7 +2341,7 @@
       "noResults": false,
       "query": "리제 hollowness",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:44.025Z"
+      "checkedAt": "2026-12-03T20:10:54.875Z"
     },
     "karaoke": {
       "tj": "68030",
@@ -2392,7 +2392,7 @@
       "noResults": false,
       "query": "유니 오네가이달링",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:09:46.952Z"
+      "checkedAt": "2026-12-03T20:09:23.211Z"
     },
     "karaoke": {
       "tj": null,
@@ -2443,7 +2443,7 @@
       "noResults": false,
       "query": "시부키 나에게꽃다발",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:31.759Z"
+      "checkedAt": "2026-12-03T20:10:43.761Z"
     },
     "karaoke": {
       "tj": null,
@@ -2488,13 +2488,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "나나 deja vu",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:02.374Z"
+      "checkedAt": "2026-12-03T20:09:27.776Z"
     },
     "karaoke": {
       "tj": "23745",
@@ -2581,7 +2581,7 @@
       "noResults": false,
       "query": "린 댄스홀",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:10.927Z"
+      "checkedAt": "2026-12-03T20:15:12.053Z"
     },
     "karaoke": {
       "tj": "68620",
@@ -2632,7 +2632,7 @@
       "noResults": false,
       "query": "후야 멜트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:49.959Z"
+      "checkedAt": "2026-12-03T20:10:59.558Z"
     },
     "karaoke": {
       "tj": "26749",
@@ -2683,7 +2683,7 @@
       "noResults": false,
       "query": "리코 오렌지",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:55.402Z"
+      "checkedAt": "2026-12-03T20:11:05.228Z"
     },
     "karaoke": {
       "tj": "28841",
@@ -2734,7 +2734,7 @@
       "noResults": false,
       "query": "리제 orion",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:11.998Z"
+      "checkedAt": "2026-12-03T20:15:14.166Z"
     },
     "karaoke": {
       "tj": "28660",
@@ -2785,7 +2785,7 @@
       "noResults": false,
       "query": "린 아이네클라이네",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:53.746Z"
+      "checkedAt": "2026-12-03T20:11:03.911Z"
     },
     "karaoke": {
       "tj": "28607",
@@ -2836,7 +2836,7 @@
       "noResults": false,
       "query": "히나 acacia",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:51.302Z"
+      "checkedAt": "2026-12-03T20:11:01.490Z"
     },
     "karaoke": {
       "tj": "68307",
@@ -2887,7 +2887,7 @@
       "noResults": false,
       "query": "리코 숨바꼭질",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:07.224Z"
+      "checkedAt": "2026-12-03T20:15:08.891Z"
     },
     "karaoke": {
       "tj": "52690",
@@ -2938,7 +2938,7 @@
       "noResults": false,
       "query": "후야 푸른하늘의랩소디",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:38.747Z"
+      "checkedAt": "2026-12-03T20:10:50.571Z"
     },
     "karaoke": {
       "tj": "28658",
@@ -2989,7 +2989,7 @@
       "noResults": false,
       "query": "리제 stellar stellar",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:52.325Z"
+      "checkedAt": "2026-12-03T20:11:01.651Z"
     },
     "karaoke": {
       "tj": "68567",
@@ -3036,7 +3036,7 @@
       "noResults": false,
       "query": "스텔라이브 star trail",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:04.749Z"
+      "checkedAt": "2026-12-03T20:11:12.537Z"
     },
     "karaoke": {
       "tj": "70786",
@@ -3083,7 +3083,7 @@
       "noResults": false,
       "query": "스텔라이브 히로인이되고싶어",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:11.162Z"
+      "checkedAt": "2026-12-03T20:11:19.148Z"
     },
     "karaoke": {
       "tj": null,
@@ -3134,7 +3134,7 @@
       "noResults": false,
       "query": "타비 사랑감기에실려",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:20.392Z"
+      "checkedAt": "2026-12-03T20:11:27.931Z"
     },
     "karaoke": {
       "tj": "52428",
@@ -3185,7 +3185,7 @@
       "noResults": false,
       "query": "리코 포니",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:09.721Z"
+      "checkedAt": "2026-12-03T20:15:11.475Z"
     },
     "karaoke": {
       "tj": "52537",
@@ -3236,7 +3236,7 @@
       "noResults": false,
       "query": "린 oh",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:19.678Z"
+      "checkedAt": "2026-12-03T20:10:32.156Z"
     },
     "karaoke": {
       "tj": null,
@@ -3287,7 +3287,7 @@
       "noResults": false,
       "query": "나나 one last kiss",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:05.108Z"
+      "checkedAt": "2026-12-03T20:11:13.357Z"
     },
     "karaoke": {
       "tj": "52459",
@@ -3338,7 +3338,7 @@
       "noResults": false,
       "query": "시부키 행복에대해내가생각한것",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:48.726Z"
+      "checkedAt": "2026-12-03T20:10:59.547Z"
     },
     "karaoke": {
       "tj": null,
@@ -3390,7 +3390,7 @@
       "noResults": false,
       "query": "히나 리제 ray",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:00.400Z"
+      "checkedAt": "2026-12-03T20:15:00.752Z"
     },
     "karaoke": {
       "tj": "28109",
@@ -3442,7 +3442,7 @@
       "noResults": true,
       "query": "마시로 린 메이드지상주의",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:28.275Z"
+      "checkedAt": "2026-12-03T20:09:52.220Z"
     },
     "karaoke": {
       "tj": null,
@@ -3493,7 +3493,7 @@
       "noResults": false,
       "query": "리제 주름맞추기",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:58.657Z"
+      "checkedAt": "2026-12-03T20:11:08.419Z"
     },
     "karaoke": {
       "tj": "52412",
@@ -3544,7 +3544,7 @@
       "noResults": false,
       "query": "린 AIZO",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:15.003Z"
+      "checkedAt": "2026-12-03T20:15:16.255Z"
     },
     "karaoke": {
       "tj": "52501",
@@ -3595,7 +3595,7 @@
       "noResults": false,
       "query": "나나 죄와벌",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:42.976Z"
+      "checkedAt": "2026-12-03T20:10:53.303Z"
     },
     "karaoke": {
       "tj": "25497",
@@ -3646,7 +3646,7 @@
       "noResults": false,
       "query": "히나 바다의유령",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:02.121Z"
+      "checkedAt": "2026-12-03T20:11:11.201Z"
     },
     "karaoke": {
       "tj": "68019",
@@ -3698,7 +3698,7 @@
       "noResults": false,
       "query": "유니 린 chocolate box",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:42.084Z"
+      "checkedAt": "2026-12-03T20:11:42.681Z"
     },
     "karaoke": {
       "tj": null,
@@ -3743,13 +3743,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "suspected",
+      "status": "cover_only",
       "rank": null,
-      "fallbackRank": null,
+      "fallbackRank": 1,
       "noResults": false,
       "query": "후야 chewing luv",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:09:57.107Z"
+      "checkedAt": "2026-12-03T20:09:19.146Z"
     },
     "karaoke": {
       "tj": "51731",
@@ -3800,7 +3800,7 @@
       "noResults": false,
       "query": "시부키 러브레터",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:22.537Z"
+      "checkedAt": "2026-12-03T20:11:30.632Z"
     },
     "karaoke": {
       "tj": "68514",
@@ -3850,7 +3850,7 @@
       "noResults": false,
       "query": "스텔라이브 세카이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:17.838Z"
+      "checkedAt": "2026-12-03T20:11:27.694Z"
     },
     "karaoke": {
       "tj": null,
@@ -3901,7 +3901,7 @@
       "noResults": false,
       "query": "히나 계절범죄",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:04.490Z"
+      "checkedAt": "2026-12-03T20:15:06.010Z"
     },
     "karaoke": {
       "tj": "83601",
@@ -3952,7 +3952,7 @@
       "noResults": false,
       "query": "시부키 daybreak frontline",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:14.864Z"
+      "checkedAt": "2026-12-03T20:11:25.074Z"
     },
     "karaoke": {
       "tj": "90144",
@@ -3997,13 +3997,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
+      "status": "hidden",
       "rank": null,
-      "fallbackRank": 1,
+      "fallbackRank": null,
       "noResults": true,
       "query": "유즈하 리코 밤을 달리다",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:09:46.794Z"
+      "checkedAt": "2026-12-03T20:11:54.049Z"
     },
     "karaoke": {
       "tj": "68381",
@@ -4054,7 +4054,7 @@
       "noResults": false,
       "query": "린 카가리비토",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:47.698Z"
+      "checkedAt": "2026-12-03T20:14:49.211Z"
     },
     "karaoke": {
       "tj": null,
@@ -4105,7 +4105,7 @@
       "noResults": false,
       "query": "나나 rain",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:56.536Z"
+      "checkedAt": "2026-12-03T20:11:06.363Z"
     },
     "karaoke": {
       "tj": "27062",
@@ -4156,7 +4156,7 @@
       "noResults": false,
       "query": "히나 멜트",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:05.692Z"
+      "checkedAt": "2026-12-03T20:09:30.444Z"
     },
     "karaoke": {
       "tj": "26749",
@@ -4207,7 +4207,7 @@
       "noResults": false,
       "query": "린 사신",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:16.084Z"
+      "checkedAt": "2026-12-03T20:15:17.345Z"
     },
     "karaoke": {
       "tj": "52430",
@@ -4258,7 +4258,7 @@
       "noResults": false,
       "query": "히나 크리스마스송",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:07.044Z"
+      "checkedAt": "2026-12-03T20:11:15.295Z"
     },
     "karaoke": {
       "tj": "27807",
@@ -4309,7 +4309,7 @@
       "noResults": false,
       "query": "시부키 메리크리",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:21.029Z"
+      "checkedAt": "2026-12-03T20:15:21.581Z"
     },
     "karaoke": {
       "tj": "25907",
@@ -4360,7 +4360,7 @@
       "noResults": false,
       "query": "리코 히로인",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:02.755Z"
+      "checkedAt": "2026-12-03T20:15:03.838Z"
     },
     "karaoke": {
       "tj": "27762",
@@ -4411,7 +4411,7 @@
       "noResults": false,
       "query": "타비 number one rockstar",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:01.521Z"
+      "checkedAt": "2026-12-03T20:11:10.428Z"
     },
     "karaoke": {
       "tj": "50742",
@@ -4462,7 +4462,7 @@
       "noResults": false,
       "query": "유니 참생활",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:53.072Z"
+      "checkedAt": "2026-12-03T20:14:54.611Z"
     },
     "karaoke": {
       "tj": null,
@@ -4513,7 +4513,7 @@
       "noResults": false,
       "query": "린 all i want for christmas is you",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:33.089Z"
+      "checkedAt": "2026-12-03T20:11:33.889Z"
     },
     "karaoke": {
       "tj": "20422",
@@ -4564,7 +4564,7 @@
       "noResults": false,
       "query": "리제 케세라세라",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:36.021Z"
+      "checkedAt": "2026-12-03T20:14:39.695Z"
     },
     "karaoke": {
       "tj": "52844",
@@ -4616,7 +4616,7 @@
       "noResults": false,
       "query": "히나 나나 joker",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:02.705Z"
+      "checkedAt": "2026-12-03T20:12:10.698Z"
     },
     "karaoke": {
       "tj": "76468",
@@ -4669,7 +4669,7 @@
       "noResults": false,
       "query": "나나 하지메 tomboy",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:58.039Z"
+      "checkedAt": "2026-12-03T20:11:07.510Z"
     },
     "karaoke": {
       "tj": "81343",
@@ -4715,12 +4715,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 1,
+      "rank": 2,
       "fallbackRank": null,
       "noResults": false,
       "query": "리제 발묘",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:14.573Z"
+      "checkedAt": "2026-12-03T20:09:36.706Z"
     },
     "karaoke": {
       "tj": null,
@@ -4771,7 +4771,7 @@
       "noResults": false,
       "query": "리코 목마름을외치다",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:34.929Z"
+      "checkedAt": "2026-12-03T20:11:35.649Z"
     },
     "karaoke": {
       "tj": "68000",
@@ -4825,7 +4825,7 @@
       "noResults": false,
       "query": "유니 후야 팝핀캔디피버",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:09.668Z"
+      "checkedAt": "2026-12-03T20:11:18.607Z"
     },
     "karaoke": {
       "tj": null,
@@ -4876,7 +4876,7 @@
       "noResults": false,
       "query": "히나 깜빡임",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:26.761Z"
+      "checkedAt": "2026-12-03T20:15:26.520Z"
     },
     "karaoke": {
       "tj": "28816",
@@ -4927,7 +4927,7 @@
       "noResults": false,
       "query": "시부키 생명에게미움받고있어",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:35.707Z"
+      "checkedAt": "2026-12-03T20:11:37.180Z"
     },
     "karaoke": {
       "tj": "68051",
@@ -4978,7 +4978,7 @@
       "noResults": false,
       "query": "나나 수평선",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:34.957Z"
+      "checkedAt": "2026-12-03T20:15:34.366Z"
     },
     "karaoke": {
       "tj": "68446",
@@ -5027,7 +5027,7 @@
       "noResults": false,
       "query": "유니 삐질게",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:17.636Z"
+      "checkedAt": "2026-12-03T20:15:18.684Z"
     },
     "karaoke": {
       "tj": "51617",
@@ -5079,7 +5079,7 @@
       "noResults": false,
       "query": "린 stay",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:47.173Z"
+      "checkedAt": "2026-12-03T20:11:56.209Z"
     },
     "karaoke": {
       "tj": "23762",
@@ -5130,7 +5130,7 @@
       "noResults": false,
       "query": "리코 아이리스아웃",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:08.182Z"
+      "checkedAt": "2026-12-03T20:11:16.522Z"
     },
     "karaoke": {
       "tj": "52959",
@@ -5183,7 +5183,7 @@
       "noResults": false,
       "query": "히나 린 제인도",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:12.281Z"
+      "checkedAt": "2026-12-03T20:11:21.906Z"
     },
     "karaoke": {
       "tj": "52972",
@@ -5236,7 +5236,7 @@
       "noResults": false,
       "query": "린 네리사 다이너마이트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:20.354Z"
+      "checkedAt": "2026-12-03T20:12:25.868Z"
     },
     "karaoke": {
       "tj": "75520",
@@ -5287,7 +5287,7 @@
       "noResults": false,
       "query": "리코 숙명",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:24.390Z"
+      "checkedAt": "2026-12-03T20:15:24.952Z"
     },
     "karaoke": {
       "tj": "68086",
@@ -5339,7 +5339,7 @@
       "noResults": false,
       "query": "리제 제인도",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:05.261Z"
+      "checkedAt": "2026-12-03T20:14:04.766Z"
     },
     "karaoke": {
       "tj": "52972",
@@ -5385,13 +5385,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 2,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "시부키 나나 울려퍼져라",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:06.519Z"
+      "checkedAt": "2026-12-03T20:09:31.298Z"
     },
     "karaoke": {
       "tj": "52553",
@@ -5442,7 +5442,7 @@
       "noResults": false,
       "query": "린 아이리스아웃",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:56.804Z"
+      "checkedAt": "2026-12-03T20:12:05.473Z"
     },
     "karaoke": {
       "tj": "52959",
@@ -5493,7 +5493,7 @@
       "noResults": true,
       "query": "아카네 리제 바니걸",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:42.140Z"
+      "checkedAt": "2026-12-03T20:10:06.338Z"
     },
     "karaoke": {
       "tj": "52693",
@@ -5544,7 +5544,7 @@
       "noResults": false,
       "query": "히나 사랑해줘",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:45.131Z"
+      "checkedAt": "2026-12-03T20:11:54.527Z"
     },
     "karaoke": {
       "tj": null,
@@ -5596,7 +5596,7 @@
       "noResults": false,
       "query": "마시로 쿵쿵앞으로",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:57.430Z"
+      "checkedAt": "2026-12-03T20:14:02.474Z"
     },
     "karaoke": {
       "tj": null,
@@ -5641,13 +5641,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "리제 프로포즈",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:03.366Z"
+      "checkedAt": "2026-12-03T20:09:28.837Z"
     },
     "karaoke": {
       "tj": null,
@@ -5698,7 +5698,7 @@
       "noResults": false,
       "query": "타비 소다팝",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:57.832Z"
+      "checkedAt": "2026-12-03T20:14:03.905Z"
     },
     "karaoke": {
       "tj": "88056",
@@ -5749,7 +5749,7 @@
       "noResults": false,
       "query": "리코 미소녀무죄파이레츠",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:11.146Z"
+      "checkedAt": "2026-12-03T20:14:12.101Z"
     },
     "karaoke": {
       "tj": "52490",
@@ -5800,7 +5800,7 @@
       "noResults": false,
       "query": "리제 surges",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:51.604Z"
+      "checkedAt": "2026-12-03T20:13:57.632Z"
     },
     "karaoke": {
       "tj": "90208",
@@ -5851,7 +5851,7 @@
       "noResults": false,
       "query": "후야 별자리가될수있다면",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:23.356Z"
+      "checkedAt": "2026-12-03T20:11:32.277Z"
     },
     "karaoke": {
       "tj": "68748",
@@ -5902,7 +5902,7 @@
       "noResults": false,
       "query": "나나 summer",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:23.272Z"
+      "checkedAt": "2026-12-03T20:12:30.435Z"
     },
     "karaoke": {
       "tj": "81810",
@@ -5953,7 +5953,7 @@
       "noResults": false,
       "query": "히나 악마의아이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:12.381Z"
+      "checkedAt": "2026-12-03T20:10:24.424Z"
     },
     "karaoke": {
       "tj": "68571",
@@ -6004,7 +6004,7 @@
       "noResults": false,
       "query": "유니 라일락",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:10.443Z"
+      "checkedAt": "2026-12-03T20:10:23.563Z"
     },
     "karaoke": {
       "tj": "68461",
@@ -6055,7 +6055,7 @@
       "noResults": false,
       "query": "린 전방향미소녀",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:17.701Z"
+      "checkedAt": "2026-12-03T20:11:25.270Z"
     },
     "karaoke": {
       "tj": "52589",
@@ -6106,7 +6106,7 @@
       "noResults": false,
       "query": "타비 healer",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:29.128Z"
+      "checkedAt": "2026-12-03T20:12:35.722Z"
     },
     "karaoke": {
       "tj": "76715",
@@ -6157,7 +6157,7 @@
       "noResults": false,
       "query": "리제 샨티",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:08.957Z"
+      "checkedAt": "2026-12-03T20:12:15.802Z"
     },
     "karaoke": {
       "tj": null,
@@ -6210,7 +6210,7 @@
       "noResults": false,
       "query": "리코 유니 리제 pop in 2",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:14.632Z"
+      "checkedAt": "2026-12-03T20:11:22.137Z"
     },
     "karaoke": {
       "tj": "52747",
@@ -6261,7 +6261,7 @@
       "noResults": false,
       "query": "히나 군청",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:38.501Z"
+      "checkedAt": "2026-12-03T20:15:37.350Z"
     },
     "karaoke": {
       "tj": "68390",
@@ -6312,7 +6312,7 @@
       "noResults": false,
       "query": "타비 refrain",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:20.964Z"
+      "checkedAt": "2026-12-03T20:11:29.747Z"
     },
     "karaoke": {
       "tj": "28832",
@@ -6364,7 +6364,7 @@
       "noResults": false,
       "query": "시부키 린 킹",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:33.937Z"
+      "checkedAt": "2026-12-03T20:12:39.240Z"
     },
     "karaoke": {
       "tj": "52470",
@@ -6415,7 +6415,7 @@
       "noResults": false,
       "query": "린 play",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:38.885Z"
+      "checkedAt": "2026-12-03T20:11:40.597Z"
     },
     "karaoke": {
       "tj": null,
@@ -6467,7 +6467,7 @@
       "noResults": false,
       "query": "린 리코 잿빛과푸름",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:09.639Z"
+      "checkedAt": "2026-12-03T20:12:17.027Z"
     },
     "karaoke": {
       "tj": "28789",
@@ -6518,7 +6518,7 @@
       "noResults": false,
       "query": "리코 체리팝",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:39.555Z"
+      "checkedAt": "2026-12-03T20:11:41.225Z"
     },
     "karaoke": {
       "tj": null,
@@ -6569,7 +6569,7 @@
       "noResults": false,
       "query": "시부키 푸름과여름",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:59.910Z"
+      "checkedAt": "2026-12-03T20:12:07.628Z"
     },
     "karaoke": {
       "tj": "68127",
@@ -6620,7 +6620,7 @@
       "noResults": false,
       "query": "나나 죽는게나아",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:23.610Z"
+      "checkedAt": "2026-12-03T20:14:28.234Z"
     },
     "karaoke": {
       "tj": "68803",
@@ -6671,7 +6671,7 @@
       "noResults": false,
       "query": "리코 걘아니야",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:00.649Z"
+      "checkedAt": "2026-12-03T20:12:09.139Z"
     },
     "karaoke": {
       "tj": "82855",
@@ -6722,7 +6722,7 @@
       "noResults": false,
       "query": "나나 걘아니야",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:17.267Z"
+      "checkedAt": "2026-12-03T20:12:23.495Z"
     },
     "karaoke": {
       "tj": "24266",
@@ -6775,7 +6775,7 @@
       "noResults": false,
       "query": "리제 린 나나 골든",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:52.401Z"
+      "checkedAt": "2026-12-03T20:12:01.587Z"
     },
     "karaoke": {
       "tj": "88040",
@@ -6828,7 +6828,7 @@
       "noResults": false,
       "query": "히나 나나 summertime",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:53.657Z"
+      "checkedAt": "2026-12-03T20:12:02.361Z"
     },
     "karaoke": {
       "tj": "52757",
@@ -6881,7 +6881,7 @@
       "noResults": false,
       "query": "린 나나 work",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:37.268Z"
+      "checkedAt": "2026-12-03T20:11:38.500Z"
     },
     "karaoke": null,
     "stelline": {
@@ -6929,7 +6929,7 @@
       "noResults": false,
       "query": "리제 취한줄을모르고",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:11.812Z"
+      "checkedAt": "2026-12-03T20:12:18.332Z"
     },
     "karaoke": {
       "tj": "52465",
@@ -6980,7 +6980,7 @@
       "noResults": false,
       "query": "나나 summertime",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:41.897Z"
+      "checkedAt": "2026-12-03T20:10:01.360Z"
     },
     "karaoke": {
       "tj": null,
@@ -7031,7 +7031,7 @@
       "noResults": false,
       "query": "리코 도쿄섄디랑데부",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:50.390Z"
+      "checkedAt": "2026-12-03T20:11:59.683Z"
     },
     "karaoke": {
       "tj": "68738",
@@ -7083,7 +7083,7 @@
       "noResults": false,
       "query": "나나 에너미",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:40.110Z"
+      "checkedAt": "2026-12-03T20:12:45.212Z"
     },
     "karaoke": {
       "tj": "23821",
@@ -7134,7 +7134,7 @@
       "noResults": false,
       "query": "린 별자리가 될 수 있다면",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:29.834Z"
+      "checkedAt": "2026-12-03T20:15:29.359Z"
     },
     "karaoke": {
       "tj": "68748",
@@ -7185,7 +7185,7 @@
       "noResults": false,
       "query": "시부키 언데드",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:08.027Z"
+      "checkedAt": "2026-12-03T20:14:08.008Z"
     },
     "karaoke": {
       "tj": "52595",
@@ -7237,7 +7237,7 @@
       "noResults": false,
       "query": "타비 나나 야화",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:51.486Z"
+      "checkedAt": "2026-12-03T20:15:49.889Z"
     },
     "karaoke": {
       "tj": "80233",
@@ -7288,7 +7288,7 @@
       "noResults": false,
       "query": "린 만찬가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:58.929Z"
+      "checkedAt": "2026-12-03T20:15:58.264Z"
     },
     "karaoke": {
       "tj": "52788",
@@ -7339,7 +7339,7 @@
       "noResults": false,
       "query": "리제 뱀파이어",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:04.138Z"
+      "checkedAt": "2026-12-03T20:16:01.481Z"
     },
     "karaoke": {
       "tj": "52515",
@@ -7390,7 +7390,7 @@
       "noResults": false,
       "query": "타비 새봄의노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:55.548Z"
+      "checkedAt": "2026-12-03T20:14:01.764Z"
     },
     "karaoke": {
       "tj": "86759",
@@ -7441,7 +7441,7 @@
       "noResults": false,
       "query": "마시로 병명상사병",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:05.305Z"
+      "checkedAt": "2026-12-03T20:14:06.627Z"
     },
     "karaoke": {
       "tj": null,
@@ -7497,7 +7497,7 @@
       "noResults": false,
       "query": "유니버스 유니버스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:49.216Z"
+      "checkedAt": "2026-12-03T20:11:59.197Z"
     },
     "karaoke": {
       "tj": null,
@@ -7548,7 +7548,7 @@
       "noResults": false,
       "query": "리코 헨스포스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:57.484Z"
+      "checkedAt": "2026-12-03T20:12:06.150Z"
     },
     "karaoke": {
       "tj": "52679",
@@ -7599,7 +7599,7 @@
       "noResults": false,
       "query": "시부키 눈싸움",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:14.008Z"
+      "checkedAt": "2026-12-03T20:15:14.643Z"
     },
     "karaoke": {
       "tj": "52776",
@@ -7651,7 +7651,7 @@
       "noResults": false,
       "query": "히나 린 lonely universe",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:54.689Z"
+      "checkedAt": "2026-12-03T20:12:04.089Z"
     },
     "karaoke": {
       "tj": null,
@@ -7702,7 +7702,7 @@
       "noResults": false,
       "query": "유니 연애서큘레이션",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:16.325Z"
+      "checkedAt": "2026-12-03T20:16:15.541Z"
     },
     "karaoke": null,
     "stelline": {
@@ -7755,7 +7755,7 @@
       "noResults": false,
       "query": "클리셰 언노운마더구스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:42.452Z"
+      "checkedAt": "2026-12-03T20:11:43.719Z"
     },
     "karaoke": {
       "tj": "52683",
@@ -7806,7 +7806,7 @@
       "noResults": false,
       "query": "나나 grand escape",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:46.030Z"
+      "checkedAt": "2026-12-03T20:12:53.359Z"
     },
     "karaoke": {
       "tj": "68067",
@@ -7855,7 +7855,7 @@
       "noResults": false,
       "query": "스텔라이브 tell your world",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:44.774Z"
+      "checkedAt": "2026-12-03T20:11:45.096Z"
     },
     "karaoke": {
       "tj": "27758",
@@ -7906,7 +7906,7 @@
       "noResults": false,
       "query": "린 stand by you",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:06.227Z"
+      "checkedAt": "2026-12-03T20:12:14.829Z"
     },
     "karaoke": {
       "tj": "68850",
@@ -7957,7 +7957,7 @@
       "noResults": false,
       "query": "린 Unbreakable Sphere",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:07.873Z"
+      "checkedAt": "2026-12-03T20:15:09.254Z"
     },
     "karaoke": {
       "tj": null,
@@ -8008,7 +8008,7 @@
       "noResults": false,
       "query": "히나 오렌지",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:11:47.571Z"
+      "checkedAt": "2026-12-03T20:11:57.380Z"
     },
     "karaoke": null,
     "stelline": {
@@ -8057,7 +8057,7 @@
       "noResults": false,
       "query": "시부키 리코 있잖아있잖아있잖아",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:20.736Z"
+      "checkedAt": "2026-12-03T20:12:27.185Z"
     },
     "karaoke": {
       "tj": "52687",
@@ -8108,7 +8108,7 @@
       "noResults": false,
       "query": "나나 모니터링",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:44.530Z"
+      "checkedAt": "2026-12-03T20:15:42.686Z"
     },
     "karaoke": {
       "tj": "52468",
@@ -8159,7 +8159,7 @@
       "noResults": false,
       "query": "리코 증표",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:32.147Z"
+      "checkedAt": "2026-12-03T20:15:31.727Z"
     },
     "karaoke": {
       "tj": "27687",
@@ -8210,7 +8210,7 @@
       "noResults": false,
       "query": "마시로 슈가로스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:32.857Z"
+      "checkedAt": "2026-12-03T20:15:32.525Z"
     },
     "karaoke": {
       "tj": null,
@@ -8261,7 +8261,7 @@
       "noResults": false,
       "query": "린 bow and arrow",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:26.042Z"
+      "checkedAt": "2026-12-03T20:12:31.549Z"
     },
     "karaoke": {
       "tj": "52796",
@@ -8312,7 +8312,7 @@
       "noResults": false,
       "query": "시부키 SOS",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:21.589Z"
+      "checkedAt": "2026-12-03T20:15:21.921Z"
     },
     "karaoke": {
       "tj": null,
@@ -8364,7 +8364,7 @@
       "noResults": false,
       "query": "린 나나 역몽",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:38.893Z"
+      "checkedAt": "2026-12-03T20:14:41.845Z"
     },
     "karaoke": {
       "tj": "68561",
@@ -8415,7 +8415,7 @@
       "noResults": true,
       "query": "리코 래빗홀",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:18.849Z"
+      "checkedAt": "2026-12-03T20:09:45.217Z"
     },
     "karaoke": {
       "tj": "52520",
@@ -8466,7 +8466,7 @@
       "noResults": false,
       "query": "리제 벚꽃너나",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:12.233Z"
+      "checkedAt": "2026-12-03T20:12:19.465Z"
     },
     "karaoke": {
       "tj": "52530",
@@ -8517,7 +8517,7 @@
       "noResults": false,
       "query": "린 wxy",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:14.470Z"
+      "checkedAt": "2026-12-03T20:12:20.830Z"
     },
     "karaoke": {
       "tj": "52444",
@@ -8568,7 +8568,7 @@
       "noResults": false,
       "query": "마시로 연예인",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:13.675Z"
+      "checkedAt": "2026-12-03T20:16:13.284Z"
     },
     "karaoke": {
       "tj": "16256",
@@ -8621,7 +8621,7 @@
       "noResults": false,
       "query": "나나 리코 린 beyond the way",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:37.144Z"
+      "checkedAt": "2026-12-03T20:12:41.885Z"
     },
     "karaoke": {
       "tj": null,
@@ -8672,7 +8672,7 @@
       "noResults": false,
       "query": "린 to x",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:14.864Z"
+      "checkedAt": "2026-12-03T20:12:22.133Z"
     },
     "karaoke": {
       "tj": "85413",
@@ -8723,7 +8723,7 @@
       "noResults": false,
       "query": "리코 마음예보",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:22.939Z"
+      "checkedAt": "2026-12-03T20:14:21.214Z"
     },
     "karaoke": {
       "tj": null,
@@ -8774,7 +8774,7 @@
       "noResults": false,
       "query": "리코 모니터링",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:24.049Z"
+      "checkedAt": "2026-12-03T20:15:24.440Z"
     },
     "karaoke": {
       "tj": "52468",
@@ -8825,7 +8825,7 @@
       "noResults": false,
       "query": "리제 내일의밤하늘초계반",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:14.100Z"
+      "checkedAt": "2026-12-03T20:14:14.501Z"
     },
     "karaoke": {
       "tj": "27984",
@@ -8877,7 +8877,7 @@
       "noResults": false,
       "query": "리코 시부키 절대적완전싫어",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:01.430Z"
+      "checkedAt": "2026-12-03T20:13:08.113Z"
     },
     "karaoke": {
       "tj": null,
@@ -8928,7 +8928,7 @@
       "noResults": false,
       "query": "나나 비행정",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:09:56.832Z"
+      "checkedAt": "2026-12-03T20:10:11.777Z"
     },
     "karaoke": {
       "tj": "68135",
@@ -8979,7 +8979,7 @@
       "noResults": false,
       "query": "린 꿈의카니발",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:13.971Z"
+      "checkedAt": "2026-12-03T20:14:13.567Z"
     },
     "karaoke": {
       "tj": null,
@@ -9030,7 +9030,7 @@
       "noResults": false,
       "query": "리코 꽃의탑",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:01.867Z"
+      "checkedAt": "2026-12-03T20:10:15.319Z"
     },
     "karaoke": {
       "tj": "68711",
@@ -9081,7 +9081,7 @@
       "noResults": false,
       "query": "히나 만찬가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:56.871Z"
+      "checkedAt": "2026-12-03T20:15:55.007Z"
     },
     "karaoke": {
       "tj": "52788",
@@ -9132,7 +9132,7 @@
       "noResults": false,
       "query": "린 specialz",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:17.358Z"
+      "checkedAt": "2026-12-03T20:14:16.826Z"
     },
     "karaoke": {
       "tj": "68876",
@@ -9183,7 +9183,7 @@
       "noResults": false,
       "query": "나나 실부프레지던트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:08.509Z"
+      "checkedAt": "2026-12-03T20:14:09.806Z"
     },
     "karaoke": {
       "tj": "68442",
@@ -9234,7 +9234,7 @@
       "noResults": false,
       "query": "시부키 겨울의선물",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:06.163Z"
+      "checkedAt": "2026-12-03T20:12:12.700Z"
     },
     "karaoke": {
       "tj": null,
@@ -9285,7 +9285,7 @@
       "noResults": false,
       "query": "리코 크리스마스송",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:09:58.255Z"
+      "checkedAt": "2026-12-03T20:10:12.137Z"
     },
     "karaoke": {
       "tj": "27807",
@@ -9336,7 +9336,7 @@
       "noResults": false,
       "query": "린 해피엔드",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:43.361Z"
+      "checkedAt": "2026-12-03T20:12:49.980Z"
     },
     "karaoke": {
       "tj": "28675",
@@ -9387,7 +9387,7 @@
       "noResults": false,
       "query": "리코 주름맞추기",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:55.741Z"
+      "checkedAt": "2026-12-03T20:15:52.816Z"
     },
     "karaoke": {
       "tj": "52412",
@@ -9436,7 +9436,7 @@
       "noResults": false,
       "query": "타비 여로",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:09:54.764Z"
+      "checkedAt": "2026-12-03T20:10:08.516Z"
     },
     "karaoke": {
       "tj": "44431",
@@ -9487,7 +9487,7 @@
       "noResults": false,
       "query": "시부키 sabotage",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:19.386Z"
+      "checkedAt": "2026-12-03T20:14:18.000Z"
     },
     "karaoke": {
       "tj": "52401",
@@ -9539,7 +9539,7 @@
       "noResults": false,
       "query": "유니 마시로 해피신디사이저",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:18.291Z"
+      "checkedAt": "2026-12-03T20:10:29.808Z"
     },
     "karaoke": {
       "tj": "27289",
@@ -9592,7 +9592,7 @@
       "noResults": false,
       "query": "리제 린 아파트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:22.799Z"
+      "checkedAt": "2026-12-03T20:12:29.134Z"
     },
     "karaoke": {
       "tj": "43681",
@@ -9644,7 +9644,7 @@
       "noResults": false,
       "query": "유니 칸나 점묘의노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:37.492Z"
+      "checkedAt": "2026-12-03T20:12:44.511Z"
     },
     "karaoke": {
       "tj": "68141",
@@ -9696,7 +9696,7 @@
       "noResults": false,
       "query": "타비 마시로 안녕또언젠가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:26.094Z"
+      "checkedAt": "2026-12-03T20:12:32.848Z"
     },
     "karaoke": {
       "tj": "52580",
@@ -9806,7 +9806,7 @@
       "noResults": false,
       "query": "스텔라이브 앨뮤랜",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:52.032Z"
+      "checkedAt": "2026-12-03T20:12:58.746Z"
     },
     "karaoke": {
       "tj": null,
@@ -9857,7 +9857,7 @@
       "noResults": false,
       "query": "리코 경화수월",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:48.677Z"
+      "checkedAt": "2026-12-03T20:15:47.688Z"
     },
     "karaoke": {
       "tj": "28657",
@@ -9908,7 +9908,7 @@
       "noResults": false,
       "query": "린 overdose",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:28.784Z"
+      "checkedAt": "2026-12-03T20:12:33.734Z"
     },
     "karaoke": {
       "tj": "68698",
@@ -9959,7 +9959,7 @@
       "noResults": true,
       "query": "히나 하루카",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:23.495Z"
+      "checkedAt": "2026-12-03T20:09:47.846Z"
     },
     "karaoke": {
       "tj": "68354",
@@ -10050,7 +10050,7 @@
       "noResults": false,
       "query": "리코 케세라세라",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:53.048Z"
+      "checkedAt": "2026-12-03T20:15:50.321Z"
     },
     "karaoke": {
       "tj": "52844",
@@ -10101,7 +10101,7 @@
       "noResults": false,
       "query": "타비 사신",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:03.235Z"
+      "checkedAt": "2026-12-03T20:12:11.344Z"
     },
     "karaoke": {
       "tj": "52430",
@@ -10153,7 +10153,7 @@
       "noResults": false,
       "query": "린 시부키 아이덴티티",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:18.687Z"
+      "checkedAt": "2026-12-03T20:13:24.533Z"
     },
     "karaoke": {
       "tj": null,
@@ -10204,7 +10204,7 @@
       "noResults": false,
       "query": "히나 새벽과반딧불이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:31.666Z"
+      "checkedAt": "2026-12-03T20:12:36.580Z"
     },
     "karaoke": {
       "tj": "27999",
@@ -10303,7 +10303,7 @@
       "noResults": false,
       "query": "리코 톤데모원더즈",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:57.664Z"
+      "checkedAt": "2026-12-03T20:13:02.995Z"
     },
     "karaoke": {
       "tj": null,
@@ -10352,7 +10352,7 @@
       "noResults": false,
       "query": "마시로 봄꿈",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:45.977Z"
+      "checkedAt": "2026-12-03T20:15:44.762Z"
     },
     "karaoke": {
       "tj": "71052",
@@ -10403,7 +10403,7 @@
       "noResults": false,
       "query": "린 사랑감기에실려",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:18.037Z"
+      "checkedAt": "2026-12-03T20:12:24.162Z"
     },
     "karaoke": {
       "tj": "52428",
@@ -10454,7 +10454,7 @@
       "noResults": false,
       "query": "나나 사무라이하트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:08.145Z"
+      "checkedAt": "2026-12-03T20:10:20.277Z"
     },
     "karaoke": null,
     "stelline": {
@@ -10504,7 +10504,7 @@
       "noResults": false,
       "query": "리코 린 getcha",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:40.943Z"
+      "checkedAt": "2026-12-03T20:12:47.550Z"
     },
     "karaoke": {
       "tj": null,
@@ -10555,7 +10555,7 @@
       "noResults": false,
       "query": "리제 밀월",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:13.904Z"
+      "checkedAt": "2026-12-03T20:13:20.327Z"
     },
     "karaoke": {
       "tj": null,
@@ -10606,7 +10606,7 @@
       "noResults": false,
       "query": "시부키 레오",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:35.334Z"
+      "checkedAt": "2026-12-03T20:12:41.067Z"
     },
     "karaoke": {
       "tj": "52773",
@@ -10655,7 +10655,7 @@
       "noResults": false,
       "query": "리제 festa",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:48.356Z"
+      "checkedAt": "2026-12-03T20:12:54.109Z"
     },
     "karaoke": {
       "tj": "44430",
@@ -10706,7 +10706,7 @@
       "noResults": false,
       "query": "리코 맑은날",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:56.645Z"
+      "checkedAt": "2026-12-03T20:13:02.308Z"
     },
     "karaoke": {
       "tj": "68953",
@@ -10757,7 +10757,7 @@
       "noResults": false,
       "query": "린 무희",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:41.355Z"
+      "checkedAt": "2026-12-03T20:15:39.957Z"
     },
     "karaoke": {
       "tj": "68807",
@@ -10806,7 +10806,7 @@
       "noResults": false,
       "query": "히나 하나",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:30.555Z"
+      "checkedAt": "2026-12-03T20:15:30.175Z"
     },
     "karaoke": {
       "tj": null,
@@ -10857,7 +10857,7 @@
       "noResults": false,
       "query": "타비 be somebody",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:04.176Z"
+      "checkedAt": "2026-12-03T20:13:10.585Z"
     },
     "karaoke": {
       "tj": "86778",
@@ -10910,7 +10910,7 @@
       "noResults": false,
       "query": "칸나 요미 공주열차",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:16.128Z"
+      "checkedAt": "2026-12-03T20:13:22.104Z"
     },
     "karaoke": null,
     "stelline": {
@@ -10958,7 +10958,7 @@
       "noResults": false,
       "query": "리제 비바라비다",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:48.724Z"
+      "checkedAt": "2026-12-03T20:12:56.162Z"
     },
     "karaoke": {
       "tj": "21847",
@@ -11009,7 +11009,7 @@
       "noResults": false,
       "query": "나나 푸른산호초",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:51.002Z"
+      "checkedAt": "2026-12-03T20:12:56.391Z"
     },
     "karaoke": {
       "tj": "27121",
@@ -11063,7 +11063,7 @@
       "noResults": false,
       "query": "스텔라이브 our tales",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:45.537Z"
+      "checkedAt": "2026-12-03T20:12:51.176Z"
     },
     "karaoke": {
       "tj": "43527",
@@ -11114,7 +11114,7 @@
       "noResults": false,
       "query": "리코 지구를줄게",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:40.457Z"
+      "checkedAt": "2026-12-03T20:13:47.612Z"
     },
     "karaoke": {
       "tj": null,
@@ -11165,7 +11165,7 @@
       "noResults": false,
       "query": "칸나 love wins all",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:32.682Z"
+      "checkedAt": "2026-12-03T20:12:38.599Z"
     },
     "karaoke": {
       "tj": "85842",
@@ -11216,7 +11216,7 @@
       "noResults": false,
       "query": "린 루머",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:13.305Z"
+      "checkedAt": "2026-12-03T20:13:19.310Z"
     },
     "karaoke": {
       "tj": null,
@@ -11267,7 +11267,7 @@
       "noResults": false,
       "query": "시부키 여우비",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:18.672Z"
+      "checkedAt": "2026-12-03T20:15:19.463Z"
     },
     "karaoke": {
       "tj": "32933",
@@ -11316,7 +11316,7 @@
       "noResults": false,
       "query": "칸나 푸른보석과어린용",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:09.386Z"
+      "checkedAt": "2026-12-03T20:09:33.847Z"
     },
     "karaoke": {
       "tj": null,
@@ -11367,7 +11367,7 @@
       "noResults": false,
       "query": "리코 괴수의꽃노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:54.061Z"
+      "checkedAt": "2026-12-03T20:12:59.725Z"
     },
     "karaoke": {
       "tj": "52988",
@@ -11418,7 +11418,7 @@
       "noResults": false,
       "query": "린 안녕또언젠가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:54.745Z"
+      "checkedAt": "2026-12-03T20:13:00.965Z"
     },
     "karaoke": {
       "tj": "52580",
@@ -11469,7 +11469,7 @@
       "noResults": false,
       "query": "리제 드라우닝",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:06.451Z"
+      "checkedAt": "2026-12-03T20:10:19.819Z"
     },
     "karaoke": {
       "tj": "83945",
@@ -11518,7 +11518,7 @@
       "noResults": false,
       "query": "칸나 frozen eclipse",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:42.699Z"
+      "checkedAt": "2026-12-03T20:12:48.422Z"
     },
     "karaoke": {
       "tj": "77931",
@@ -11569,7 +11569,7 @@
       "noResults": false,
       "query": "마시로 댄스로봇댄스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:13.901Z"
+      "checkedAt": "2026-12-03T20:10:26.997Z"
     },
     "karaoke": {
       "tj": "68096",
@@ -11620,7 +11620,7 @@
       "noResults": false,
       "query": "리제 멜트",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:12:59.050Z"
+      "checkedAt": "2026-12-03T20:13:05.643Z"
     },
     "karaoke": {
       "tj": "26749",
@@ -11671,7 +11671,7 @@
       "noResults": false,
       "query": "히나 달을가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:05.431Z"
+      "checkedAt": "2026-12-03T20:10:17.913Z"
     },
     "karaoke": {
       "tj": "79185",
@@ -11720,7 +11720,7 @@
       "noResults": false,
       "query": "유니 supadopa",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:21.013Z"
+      "checkedAt": "2026-12-03T20:13:27.338Z"
     },
     "karaoke": {
       "tj": null,
@@ -11771,7 +11771,7 @@
       "noResults": false,
       "query": "타비 hero",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:30.999Z"
+      "checkedAt": "2026-12-03T20:13:38.811Z"
     },
     "karaoke": {
       "tj": null,
@@ -11822,7 +11822,7 @@
       "noResults": false,
       "query": "리제 프라이드혁명",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:24.260Z"
+      "checkedAt": "2026-12-03T20:13:31.585Z"
     },
     "karaoke": {
       "tj": "27767",
@@ -11873,7 +11873,7 @@
       "noResults": false,
       "query": "히나 17살의노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:18.891Z"
+      "checkedAt": "2026-12-03T20:13:25.210Z"
     },
     "karaoke": {
       "tj": "68708",
@@ -11924,7 +11924,7 @@
       "noResults": false,
       "query": "칸나 역광",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:09:56.006Z"
+      "checkedAt": "2026-12-03T20:10:09.472Z"
     },
     "karaoke": {
       "tj": "68868",
@@ -11973,7 +11973,7 @@
       "noResults": false,
       "query": "스텔라이브 소리가나는쪽으로",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:26.804Z"
+      "checkedAt": "2026-12-03T20:13:34.356Z"
     },
     "karaoke": {
       "tj": "28182",
@@ -12024,7 +12024,7 @@
       "noResults": false,
       "query": "마시로 안녕꽃도둑씨",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:11.404Z"
+      "checkedAt": "2026-12-03T20:13:16.714Z"
     },
     "karaoke": {
       "tj": null,
@@ -12075,7 +12075,7 @@
       "noResults": false,
       "query": "리코 용사",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:53.733Z"
+      "checkedAt": "2026-12-03T20:15:52.414Z"
     },
     "karaoke": {
       "tj": "68860",
@@ -12126,7 +12126,7 @@
       "noResults": false,
       "query": "나나 가짜얼굴",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:03.708Z"
+      "checkedAt": "2026-12-03T20:13:08.125Z"
     },
     "karaoke": {
       "tj": null,
@@ -12177,7 +12177,7 @@
       "noResults": false,
       "query": "린 유령도쿄",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:38.026Z"
+      "checkedAt": "2026-12-03T20:15:36.921Z"
     },
     "karaoke": {
       "tj": "52447",
@@ -12228,7 +12228,7 @@
       "noResults": false,
       "query": "시부키 너에게메롱",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:08.724Z"
+      "checkedAt": "2026-12-03T20:13:14.284Z"
     },
     "karaoke": {
       "tj": null,
@@ -12279,7 +12279,7 @@
       "noResults": false,
       "query": "칸나 애타는한가슴을달랠수있다면",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:25.176Z"
+      "checkedAt": "2026-12-03T20:13:32.921Z"
     },
     "karaoke": {
       "tj": null,
@@ -12330,7 +12330,7 @@
       "noResults": false,
       "query": "히나 봄을기다리다",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:33.223Z"
+      "checkedAt": "2026-12-03T20:13:39.485Z"
     },
     "karaoke": {
       "tj": null,
@@ -12435,7 +12435,7 @@
       "noResults": false,
       "query": "스텔라이브 stars align",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:07.082Z"
+      "checkedAt": "2026-12-03T20:13:13.881Z"
     },
     "karaoke": {
       "tj": null,
@@ -12485,7 +12485,7 @@
       "noResults": false,
       "query": "히나 마시로 dear my fairy",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:23.062Z"
+      "checkedAt": "2026-12-03T20:13:30.703Z"
     },
     "karaoke": {
       "tj": "44461",
@@ -12536,7 +12536,7 @@
       "noResults": false,
       "query": "유니 두근어질",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:27.822Z"
+      "checkedAt": "2026-12-03T20:13:36.363Z"
     },
     "karaoke": null,
     "stelline": {
@@ -12583,7 +12583,7 @@
       "noResults": false,
       "query": "힛온샷",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:30.012Z"
+      "checkedAt": "2026-12-03T20:13:36.694Z"
     },
     "karaoke": {
       "tj": "77929",
@@ -12635,7 +12635,7 @@
       "noResults": false,
       "query": "마시로 타비 사랑하고 있는거야",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:47.649Z"
+      "checkedAt": "2026-12-03T20:15:45.282Z"
     },
     "karaoke": {
       "tj": null,
@@ -12681,7 +12681,7 @@
       "noResults": false,
       "query": "히나 라푼젤",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:04.854Z"
+      "checkedAt": "2026-12-03T20:16:03.591Z"
     },
     "karaoke": {
       "tj": null,
@@ -12732,7 +12732,7 @@
       "noResults": false,
       "query": "타비 첫사랑",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:01.721Z"
+      "checkedAt": "2026-12-03T20:16:00.382Z"
     },
     "karaoke": {
       "tj": "78872",
@@ -12783,7 +12783,7 @@
       "noResults": false,
       "query": "히나 sweet dreams my dear",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:16.296Z"
+      "checkedAt": "2026-12-03T20:13:22.780Z"
     },
     "karaoke": {
       "tj": null,
@@ -12832,7 +12832,7 @@
       "noResults": false,
       "query": "칸나 최종화 어쿠스틱",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:45.633Z"
+      "checkedAt": "2026-12-03T20:13:52.425Z"
     },
     "karaoke": {
       "tj": "44429",
@@ -12883,7 +12883,7 @@
       "noResults": false,
       "query": "리제 선잠",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:11.765Z"
+      "checkedAt": "2026-12-03T20:09:35.808Z"
     },
     "karaoke": {
       "tj": "68961",
@@ -12930,7 +12930,7 @@
       "noResults": false,
       "query": "스텔라이브 milky way",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:03.276Z"
+      "checkedAt": "2026-12-03T20:10:16.850Z"
     },
     "karaoke": {
       "tj": "86060",
@@ -12977,7 +12977,7 @@
       "noResults": false,
       "query": "스텔라이브 starry way",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:08.694Z"
+      "checkedAt": "2026-12-03T20:09:32.769Z"
     },
     "karaoke": {
       "tj": "86334",
@@ -13028,7 +13028,7 @@
       "noResults": false,
       "query": "마시로 츄다양성",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:36.470Z"
+      "checkedAt": "2026-12-03T20:13:42.413Z"
     },
     "karaoke": {
       "tj": "52425",
@@ -13079,7 +13079,7 @@
       "noResults": false,
       "query": "리제 절정찬가",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:31.151Z"
+      "checkedAt": "2026-12-03T20:14:34.357Z"
     },
     "karaoke": {
       "tj": "52727",
@@ -13130,7 +13130,7 @@
       "noResults": false,
       "query": "히나 피날레",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:27.580Z"
+      "checkedAt": "2026-12-03T20:15:27.380Z"
     },
     "karaoke": {
       "tj": "68845",
@@ -13181,7 +13181,7 @@
       "noResults": false,
       "query": "칸나 괴수의꽃노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:00.743Z"
+      "checkedAt": "2026-12-03T20:13:06.088Z"
     },
     "karaoke": {
       "tj": "52988",
@@ -13232,7 +13232,7 @@
       "noResults": false,
       "query": "리제 눈이녹을때",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:21.028Z"
+      "checkedAt": "2026-12-03T20:13:28.506Z"
     },
     "karaoke": {
       "tj": null,
@@ -13276,12 +13276,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 12,
+      "rank": 6,
       "fallbackRank": null,
       "noResults": false,
       "query": "유니 내꺼 하는 법",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:26.747Z"
+      "checkedAt": "2026-12-03T20:09:48.443Z"
     },
     "karaoke": null,
     "stelline": null
@@ -13324,7 +13324,7 @@
       "noResults": false,
       "query": "히나 그저네게맑아라",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:06.238Z"
+      "checkedAt": "2026-12-03T20:13:11.023Z"
     },
     "karaoke": {
       "tj": "68061",
@@ -13375,7 +13375,7 @@
       "noResults": false,
       "query": "마시로 우주비행사의노래",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:20.747Z"
+      "checkedAt": "2026-12-03T20:14:19.046Z"
     },
     "karaoke": {
       "tj": null,
@@ -13424,7 +13424,7 @@
       "noResults": false,
       "query": "리제 Stranger",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:36.363Z"
+      "checkedAt": "2026-12-03T20:15:35.036Z"
     },
     "karaoke": {
       "tj": null,
@@ -13475,7 +13475,7 @@
       "noResults": false,
       "query": "유니 멜라",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:52.213Z"
+      "checkedAt": "2026-12-03T20:13:59.109Z"
     },
     "karaoke": {
       "tj": "68562",
@@ -13526,7 +13526,7 @@
       "noResults": false,
       "query": "타비 낮에뜨는달",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:43.340Z"
+      "checkedAt": "2026-12-03T20:13:51.043Z"
     },
     "karaoke": {
       "tj": "64242",
@@ -13577,7 +13577,7 @@
       "noResults": false,
       "query": "칸나 감그레이",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:16.905Z"
+      "checkedAt": "2026-12-03T20:14:15.882Z"
     },
     "karaoke": {
       "tj": "68357",
@@ -13626,7 +13626,7 @@
       "noResults": false,
       "query": "칸나 최종화",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:50.920Z"
+      "checkedAt": "2026-12-03T20:15:48.138Z"
     },
     "karaoke": {
       "tj": "44108",
@@ -13677,7 +13677,7 @@
       "noResults": false,
       "query": "리제 나라는것",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:09:59.301Z"
+      "checkedAt": "2026-12-03T20:10:14.354Z"
     },
     "karaoke": {
       "tj": "68248",
@@ -13728,7 +13728,7 @@
       "noResults": false,
       "query": "칸나 사랑해줘",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:10.057Z"
+      "checkedAt": "2026-12-03T20:13:16.136Z"
     },
     "karaoke": {
       "tj": null,
@@ -13779,7 +13779,7 @@
       "noResults": false,
       "query": "칸나 지구본",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:14.479Z"
+      "checkedAt": "2026-12-03T20:16:13.375Z"
     },
     "karaoke": {
       "tj": "68840",
@@ -13830,7 +13830,7 @@
       "noResults": false,
       "query": "마시로 pale",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:11.122Z"
+      "checkedAt": "2026-12-03T20:14:10.876Z"
     },
     "karaoke": {
       "tj": null,
@@ -13881,7 +13881,7 @@
       "noResults": false,
       "query": "칸나 킥백",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:39.559Z"
+      "checkedAt": "2026-12-03T20:13:45.702Z"
     },
     "karaoke": {
       "tj": "68677",
@@ -13932,7 +13932,7 @@
       "noResults": false,
       "query": "칸나 레이디",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:49.480Z"
+      "checkedAt": "2026-12-03T20:13:55.928Z"
     },
     "karaoke": {
       "tj": "68495",
@@ -13983,7 +13983,7 @@
       "noResults": false,
       "query": "타비 그여름에피어나",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:16.587Z"
+      "checkedAt": "2026-12-03T20:10:29.309Z"
     },
     "karaoke": {
       "tj": null,
@@ -14034,7 +14034,7 @@
       "noResults": false,
       "query": "칸나 잠이드는거리",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:37.156Z"
+      "checkedAt": "2026-12-03T20:13:44.653Z"
     },
     "karaoke": {
       "tj": null,
@@ -14085,7 +14085,7 @@
       "noResults": false,
       "query": "히나 드라마",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:58.365Z"
+      "checkedAt": "2026-12-03T20:15:55.787Z"
     },
     "karaoke": {
       "tj": "80824",
@@ -14134,7 +14134,7 @@
       "noResults": false,
       "query": "유니 내꺼하는법",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:34.186Z"
+      "checkedAt": "2026-12-03T20:13:41.948Z"
     },
     "karaoke": {
       "tj": "84251",
@@ -14185,7 +14185,7 @@
       "noResults": false,
       "query": "유니 아이돌",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:10.041Z"
+      "checkedAt": "2026-12-03T20:16:06.964Z"
     },
     "karaoke": {
       "tj": "68781",
@@ -14234,7 +14234,7 @@
       "noResults": false,
       "query": "칸나 색채",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:41.892Z"
+      "checkedAt": "2026-12-03T20:15:40.725Z"
     },
     "karaoke": {
       "tj": null,
@@ -14280,12 +14280,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 1,
+      "rank": 2,
       "fallbackRank": null,
       "noResults": false,
       "query": "타비 그여름의어느날은",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:32.425Z"
+      "checkedAt": "2026-12-03T20:14:35.303Z"
     },
     "karaoke": {
       "tj": null,
@@ -14336,7 +14336,7 @@
       "noResults": false,
       "query": "리제 괴물",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:15:43.956Z"
+      "checkedAt": "2026-12-03T20:15:42.258Z"
     },
     "karaoke": {
       "tj": "68387",
@@ -14387,7 +14387,7 @@
       "noResults": false,
       "query": "마시로 퀘스천",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:01.436Z"
+      "checkedAt": "2026-12-03T20:15:58.897Z"
     },
     "karaoke": {
       "tj": "52802",
@@ -14438,7 +14438,7 @@
       "noResults": false,
       "query": "히나 낙향",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:07.116Z"
+      "checkedAt": "2026-12-03T20:16:04.302Z"
     },
     "karaoke": {
       "tj": "68450",
@@ -14487,7 +14487,7 @@
       "noResults": false,
       "query": "칸나 어딕션",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:42.500Z"
+      "checkedAt": "2026-12-03T20:13:49.114Z"
     },
     "karaoke": {
       "tj": "83718",
@@ -14538,7 +14538,7 @@
       "noResults": false,
       "query": "칸나 아이돌",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:29.380Z"
+      "checkedAt": "2026-12-03T20:14:32.568Z"
     },
     "karaoke": {
       "tj": "68781",
@@ -14589,7 +14589,7 @@
       "noResults": false,
       "query": "유니 굿바이선언",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:54.805Z"
+      "checkedAt": "2026-12-03T20:13:59.681Z"
     },
     "karaoke": {
       "tj": "68500",
@@ -14640,7 +14640,7 @@
       "noResults": false,
       "query": "칸나 에러",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:07.474Z"
+      "checkedAt": "2026-12-03T20:16:06.757Z"
     },
     "karaoke": {
       "tj": null,
@@ -14691,7 +14691,7 @@
       "noResults": false,
       "query": "칸나 스즈메",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:16.841Z"
+      "checkedAt": "2026-12-03T20:16:16.422Z"
     },
     "karaoke": null,
     "stelline": {
@@ -14739,7 +14739,7 @@
       "noResults": false,
       "query": "칸나 삼문소설",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:35.763Z"
+      "checkedAt": "2026-12-03T20:14:38.621Z"
     },
     "karaoke": {
       "tj": "68346",
@@ -14790,7 +14790,7 @@
       "noResults": false,
       "query": "칸나 신시대",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:14:39.090Z"
+      "checkedAt": "2026-12-03T20:14:42.062Z"
     },
     "karaoke": {
       "tj": "68799",
@@ -14841,7 +14841,7 @@
       "noResults": false,
       "query": "유니 사랑의말",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:48.857Z"
+      "checkedAt": "2026-12-03T20:13:55.339Z"
     },
     "karaoke": {
       "tj": null,
@@ -14892,7 +14892,7 @@
       "noResults": false,
       "query": "유니 베텔기우스",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:12.434Z"
+      "checkedAt": "2026-12-03T20:16:10.024Z"
     },
     "karaoke": {
       "tj": "68553",
@@ -14943,7 +14943,7 @@
       "noResults": false,
       "query": "칸나 좋아하니까",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:16:10.463Z"
+      "checkedAt": "2026-12-03T20:16:10.015Z"
     },
     "karaoke": {
       "tj": "68523",
@@ -14994,7 +14994,7 @@
       "noResults": false,
       "query": "칸나 Cookie",
       "source": "KR",
-      "checkedAt": "2026-12-03T12:10:37.456Z"
+      "checkedAt": "2026-12-03T20:09:58.605Z"
     },
     "karaoke": {
       "tj": "82076",
@@ -15040,7 +15040,7 @@
       "noResults": false,
       "query": "유니 긍지높은아이돌",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:10:21.175Z"
+      "checkedAt": "2026-12-03T20:10:32.462Z"
     },
     "karaoke": {
       "tj": null,
@@ -15091,7 +15091,7 @@
       "noResults": false,
       "query": "칸나 나는최강",
       "source": "KR",
-      "checkedAt": "2026-12-02T20:13:46.055Z"
+      "checkedAt": "2026-12-03T20:13:53.303Z"
     },
     "karaoke": {
       "tj": "52717",
