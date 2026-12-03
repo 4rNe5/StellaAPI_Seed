@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-03T04:09:30.880Z",
+ "fetchedAt": "2026-12-03T12:11:19.916Z",
  "data": {
   "all_songs": [
    {
@@ -14,18 +14,9 @@
    {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
-   },
-   {
-    "query": "히나 별빛걸음",
-    "video_id": "P59bE-v1Txo"
    }
   ],
   "cover_matches": [
-   {
-    "fallback_query": "리제 바니걸 cover",
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
-   },
    {
     "fallback_query": "리코 래빗홀 cover",
     "query": "리코 래빗홀",
@@ -35,11 +26,6 @@
     "fallback_query": "리코 마시로 악마가아닌걸 cover",
     "query": "리코 마시로 악마가아닌걸",
     "video_id": "xKA5wKYMFhM"
-   },
-   {
-    "fallback_query": "리코 밤을 달리다 cover",
-    "query": "리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
    },
    {
     "fallback_query": "마시로 린 메이드지상주의 cover",
@@ -135,7 +121,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796256591,
+    "searched_time": 1796285477,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -159,6 +145,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796256730
+  "searched_time": 1796285477
  }
 }
