@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-05T04:09:40.846Z",
+ "fetchedAt": "2026-12-05T12:09:13.041Z",
  "data": {
   "all_songs": [
    {
@@ -37,6 +37,21 @@
    }
   ],
   "cover_matches": [
+   {
+    "fallback_query": "나나 deja vu cover",
+    "query": "나나 deja vu",
+    "video_id": "KmH0RhhenzE"
+   },
+   {
+    "fallback_query": "나나 drivers license cover",
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
+   },
+   {
+    "fallback_query": "리제 괴수의꽃노래 cover",
+    "query": "리제 괴수의꽃노래",
+    "video_id": "yCVZq40vqLk"
+   },
    {
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
@@ -151,12 +166,12 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796400640,
+    "searched_time": 1796458247,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796400666,
+    "searched_time": 1796458274,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -171,7 +186,7 @@
    },
    {
     "query": "유즈하 리코 밤을 달리다",
-    "searched_time": 1796429279,
+    "searched_time": 1796458302,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -180,6 +195,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796429509
+  "searched_time": 1796458302
  }
 }
