@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-05T12:09:13.041Z",
+ "fetchedAt": "2026-12-05T20:16:28.846Z",
  "data": {
   "all_songs": [
    {
@@ -12,20 +12,20 @@
     "video_id": "Zetk77I6_s8"
    },
    {
-    "query": "리제 발묘",
-    "video_id": "R_B4tmy2DVA"
-   },
-   {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
+   },
+   {
+    "query": "시부키 tomato time",
+    "video_id": "O6q5n_-uq90"
    },
    {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
    },
    {
-    "query": "아카네 리제 바니걸",
-    "video_id": "SIBtVNjRois"
+    "query": "유니 오네가이달링",
+    "video_id": "bRa_zAaaCCE"
    },
    {
     "query": "유즈하 리코 밤을 달리다",
@@ -68,19 +68,14 @@
     "video_id": "xKA5wKYMFhM"
    },
    {
-    "fallback_query": "리코 밤을 달리다 cover",
-    "query": "리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
-    "fallback_query": "마시로 구르는 바위 네게 아침이 내린다 cover",
-    "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "video_id": "SiBzI2htX2o"
-   },
-   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "아카네 리제 바니걸 cover",
+    "query": "아카네 리제 바니걸",
+    "video_id": "SIBtVNjRois"
    },
    {
     "fallback_query": "토아 제육감 cover",
@@ -111,12 +106,12 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796429398,
+    "searched_time": 1796487014,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796429350,
+    "searched_time": 1796486969,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -150,11 +145,6 @@
     "video_id": "lBtlpVXmbYY"
    },
    {
-    "query": "린 toxic till the end",
-    "searched_time": 1795882060,
-    "video_id": "rFOYNcD51S0"
-   },
-   {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
     "searched_time": 1796227741,
     "video_id": "SiBzI2htX2o"
@@ -170,6 +160,11 @@
     "video_id": "WnCMBCpENio"
    },
    {
+    "query": "시부키 tomato time",
+    "searched_time": 1796486900,
+    "video_id": "O6q5n_-uq90"
+   },
+   {
     "query": "시부키 모시모시",
     "searched_time": 1796458274,
     "video_id": "zQp6ZZAT6ew"
@@ -181,7 +176,7 @@
    },
    {
     "query": "유니 오네가이달링",
-    "searched_time": 1796198977,
+    "searched_time": 1796487084,
     "video_id": "bRa_zAaaCCE"
    },
    {
@@ -191,10 +186,10 @@
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1796429468,
+    "searched_time": 1796487038,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796458302
+  "searched_time": 1796487084
  }
 }
