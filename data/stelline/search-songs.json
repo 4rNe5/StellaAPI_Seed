@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-06T12:09:00.662Z",
+ "fetchedAt": "2026-12-06T20:15:56.153Z",
  "data": [
   {
    "checked_at": 1796025620,
@@ -24,10 +24,10 @@
    "video_id": "H4T4ihraPic"
   },
   {
-   "checked_at": 1796515664,
-   "fallback_query": "나나 deja vu cover",
+   "checked_at": 1796573295,
+   "fallback_query": null,
    "query": "나나 deja vu",
-   "state": "cover_only",
+   "state": "blocked",
    "video_id": "KmH0RhhenzE"
   },
   {
@@ -220,7 +220,7 @@
    "video_id": "Zetk77I6_s8"
   },
   {
-   "checked_at": 1796515644,
+   "checked_at": 1796572902,
    "fallback_query": null,
    "query": "나나 희극",
    "state": "visible",
@@ -297,10 +297,10 @@
    "video_id": "naWmFCbwi3M"
   },
   {
-   "checked_at": 1796515691,
-   "fallback_query": null,
+   "checked_at": 1796573315,
+   "fallback_query": "리제 괴수의꽃노래 cover",
    "query": "리제 괴수의꽃노래",
-   "state": "blocked",
+   "state": "cover_only",
    "video_id": "yCVZq40vqLk"
   },
   {
@@ -388,17 +388,17 @@
    "video_id": "7zsY6Ex9dMI"
   },
   {
-   "checked_at": 1796544171,
+   "checked_at": 1796573268,
    "fallback_query": null,
    "query": "리제 바니걸",
    "state": "visible",
    "video_id": "SIBtVNjRois"
   },
   {
-   "checked_at": 1796515870,
-   "fallback_query": "리제 발묘 cover",
+   "checked_at": 1796573175,
+   "fallback_query": null,
    "query": "리제 발묘",
-   "state": "cover_only",
+   "state": "visible",
    "video_id": "R_B4tmy2DVA"
   },
   {
@@ -563,7 +563,7 @@
    "video_id": "yuxa6o1_scc"
   },
   {
-   "checked_at": 1796515772,
+   "checked_at": 1796573396,
    "fallback_query": "리코 래빗홀 cover",
    "query": "리코 래빗홀",
    "state": "cover_only",
@@ -577,7 +577,7 @@
    "video_id": "7CQuc6Jf4UE"
   },
   {
-   "checked_at": 1796515752,
+   "checked_at": 1796573376,
    "fallback_query": "리코 마시로 악마가아닌걸 cover",
    "query": "리코 마시로 악마가아닌걸",
    "state": "cover_only",
@@ -689,7 +689,7 @@
    "video_id": "C0hOHzutBRI"
   },
   {
-   "checked_at": 1794268841,
+   "checked_at": 1796572820,
    "fallback_query": null,
    "query": "리코 용사",
    "state": "visible",
@@ -731,21 +731,21 @@
    "video_id": "qCUeBAUMv80"
   },
   {
-   "checked_at": 1794268861,
+   "checked_at": 1796572841,
    "fallback_query": null,
    "query": "리코 케세라세라",
    "state": "visible",
    "video_id": "J49wnPBsyrU"
   },
   {
-   "checked_at": 1794268881,
+   "checked_at": 1796572861,
    "fallback_query": null,
    "query": "리코 크리스마스송",
    "state": "visible",
    "video_id": "gXJMNur50m8"
   },
   {
-   "checked_at": 1794297620,
+   "checked_at": 1796572881,
    "fallback_query": null,
    "query": "리코 톤데모원더즈",
    "state": "visible",
@@ -1095,7 +1095,7 @@
    "video_id": "m5XU_4r1yV0"
   },
   {
-   "checked_at": 1796515896,
+   "checked_at": 1796573499,
    "fallback_query": null,
    "query": "마시로 구르는 바위 네게 아침이 내린다",
    "state": "blocked",
@@ -1200,7 +1200,7 @@
    "video_id": "Y3McmrSFy1E"
   },
   {
-   "checked_at": 1796544122,
+   "checked_at": 1796573244,
    "fallback_query": null,
    "query": "메리 도쿄테디베어",
    "state": "visible",
@@ -1270,7 +1270,7 @@
    "video_id": "5kTp7SQCR_Y"
   },
   {
-   "checked_at": 1796515800,
+   "checked_at": 1796573424,
    "fallback_query": null,
    "query": "스텔라이브 twinkle",
    "state": "blocked",
@@ -1368,7 +1368,7 @@
    "video_id": "QbSMSvVMHqU"
   },
   {
-   "checked_at": 1796544102,
+   "checked_at": 1796573223,
    "fallback_query": null,
    "query": "시부키 나나 울려퍼져라",
    "state": "visible",
@@ -1438,7 +1438,7 @@
    "video_id": "30dd8K_i-38"
   },
   {
-   "checked_at": 1796515824,
+   "checked_at": 1796573450,
    "fallback_query": null,
    "query": "시부키 모시모시",
    "state": "blocked",
@@ -1690,10 +1690,10 @@
    "video_id": "CbuiRlGeA-g"
   },
   {
-   "checked_at": 1796515850,
-   "fallback_query": null,
+   "checked_at": 1796573470,
+   "fallback_query": "유즈하 리코 밤을 달리다 cover",
    "query": "유즈하 리코 밤을 달리다",
-   "state": "blocked",
+   "state": "cover_only",
    "video_id": "lBtlpVXmbYY"
   },
   {
@@ -2236,7 +2236,7 @@
    "video_id": "UcFBb927-kU"
   },
   {
-   "checked_at": 1796515711,
+   "checked_at": 1796573335,
    "fallback_query": "히나 리코 소녀레이 cover",
    "query": "히나 리코 소녀레이",
    "state": "cover_only",
@@ -2376,7 +2376,7 @@
    "video_id": "rQaluJS-Tc0"
   },
   {
-   "checked_at": 1796515732,
+   "checked_at": 1796573356,
    "fallback_query": "히나 하루카 cover",
    "query": "히나 하루카",
    "state": "cover_only",

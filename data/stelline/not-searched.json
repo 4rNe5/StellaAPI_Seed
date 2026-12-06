@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-06T12:09:01.157Z",
+ "fetchedAt": "2026-12-06T20:15:56.447Z",
  "data": {
   "all_songs": [
+   {
+    "query": "나나 deja vu",
+    "video_id": "KmH0RhhenzE"
+   },
    {
     "query": "나나 논블레스오브리주",
     "video_id": "YXIz7U42pgk"
@@ -10,10 +14,6 @@
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
-   },
-   {
-    "query": "리제 괴수의꽃노래",
-    "video_id": "yCVZq40vqLk"
    },
    {
     "query": "린 toxic till the end",
@@ -36,29 +36,20 @@
     "video_id": "SIBtVNjRois"
    },
    {
-    "query": "유즈하 리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
     "query": "히나 별빛걸음",
     "video_id": "P59bE-v1Txo"
    }
   ],
   "cover_matches": [
    {
-    "fallback_query": "나나 deja vu cover",
-    "query": "나나 deja vu",
-    "video_id": "KmH0RhhenzE"
-   },
-   {
     "fallback_query": "나나 drivers license cover",
     "query": "나나 drivers license",
     "video_id": "SUJm8SX87DY"
    },
    {
-    "fallback_query": "리제 발묘 cover",
-    "query": "리제 발묘",
-    "video_id": "R_B4tmy2DVA"
+    "fallback_query": "리제 괴수의꽃노래 cover",
+    "query": "리제 괴수의꽃노래",
+    "video_id": "yCVZq40vqLk"
    },
    {
     "fallback_query": "리제 프로포즈 cover",
@@ -86,6 +77,11 @@
     "video_id": "bRa_zAaaCCE"
    },
    {
+    "fallback_query": "유즈하 리코 밤을 달리다 cover",
+    "query": "유즈하 리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
+   },
+   {
     "fallback_query": "토아 제육감 cover",
     "query": "토아 제육감",
     "video_id": "MZNKiadMo3U"
@@ -104,7 +100,7 @@
   "recent": [
    {
     "query": "나나 deja vu",
-    "searched_time": 1796198896,
+    "searched_time": 1796573295,
     "video_id": "KmH0RhhenzE"
    },
    {
@@ -159,7 +155,7 @@
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1796515896,
+    "searched_time": 1796573499,
     "video_id": "SiBzI2htX2o"
    },
    {
@@ -169,7 +165,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796515800,
+    "searched_time": 1796573424,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -179,7 +175,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796515824,
+    "searched_time": 1796573450,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -203,6 +199,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796544688
+  "searched_time": 1796573499
  }
 }
