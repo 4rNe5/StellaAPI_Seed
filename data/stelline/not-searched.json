@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-06T04:09:38.350Z",
+ "fetchedAt": "2026-12-06T12:09:01.157Z",
  "data": {
   "all_songs": [
    {
@@ -16,6 +16,10 @@
     "video_id": "yCVZq40vqLk"
    },
    {
+    "query": "린 toxic till the end",
+    "video_id": "rFOYNcD51S0"
+   },
+   {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
     "video_id": "SiBzI2htX2o"
    },
@@ -24,16 +28,12 @@
     "video_id": "WnCMBCpENio"
    },
    {
-    "query": "시부키 tomato time",
-    "video_id": "O6q5n_-uq90"
-   },
-   {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
    },
    {
-    "query": "유니 오네가이달링",
-    "video_id": "bRa_zAaaCCE"
+    "query": "아카네 리제 바니걸",
+    "video_id": "SIBtVNjRois"
    },
    {
     "query": "유즈하 리코 밤을 달리다",
@@ -49,6 +49,11 @@
     "fallback_query": "나나 deja vu cover",
     "query": "나나 deja vu",
     "video_id": "KmH0RhhenzE"
+   },
+   {
+    "fallback_query": "나나 drivers license cover",
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
    },
    {
     "fallback_query": "리제 발묘 cover",
@@ -76,9 +81,9 @@
     "video_id": "5uOxZswwBx4"
    },
    {
-    "fallback_query": "아카네 리제 바니걸 cover",
-    "query": "아카네 리제 바니걸",
-    "video_id": "SIBtVNjRois"
+    "fallback_query": "유니 오네가이달링 cover",
+    "query": "유니 오네가이달링",
+    "video_id": "bRa_zAaaCCE"
    },
    {
     "fallback_query": "토아 제육감 cover",
@@ -109,12 +114,12 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796487014,
+    "searched_time": 1796544602,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796486969,
+    "searched_time": 1796544553,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -148,6 +153,11 @@
     "video_id": "lBtlpVXmbYY"
    },
    {
+    "query": "린 toxic till the end",
+    "searched_time": 1796544477,
+    "video_id": "rFOYNcD51S0"
+   },
+   {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
     "searched_time": 1796515896,
     "video_id": "SiBzI2htX2o"
@@ -174,7 +184,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796429326,
+    "searched_time": 1796544525,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -189,10 +199,10 @@
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1796487038,
+    "searched_time": 1796544627,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796515896
+  "searched_time": 1796544688
  }
 }
