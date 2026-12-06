@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-05T20:16:28.846Z",
+ "fetchedAt": "2026-12-06T00:36:43.544Z",
  "data": {
   "all_songs": [
    {
@@ -10,6 +10,14 @@
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
+   },
+   {
+    "query": "리제 괴수의꽃노래",
+    "video_id": "yCVZq40vqLk"
+   },
+   {
+    "query": "마시로 구르는 바위 네게 아침이 내린다",
+    "video_id": "SiBzI2htX2o"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -43,14 +51,9 @@
     "video_id": "KmH0RhhenzE"
    },
    {
-    "fallback_query": "나나 drivers license cover",
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
-   },
-   {
-    "fallback_query": "리제 괴수의꽃노래 cover",
-    "query": "리제 괴수의꽃노래",
-    "video_id": "yCVZq40vqLk"
+    "fallback_query": "리제 발묘 cover",
+    "query": "리제 발묘",
+    "video_id": "R_B4tmy2DVA"
    },
    {
     "fallback_query": "리제 프로포즈 cover",
@@ -121,7 +124,7 @@
    },
    {
     "query": "리제 괴수의꽃노래",
-    "searched_time": 1796141441,
+    "searched_time": 1796515691,
     "video_id": "yCVZq40vqLk"
    },
    {
@@ -146,7 +149,7 @@
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1796227741,
+    "searched_time": 1796515896,
     "video_id": "SiBzI2htX2o"
    },
    {
@@ -156,7 +159,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796458247,
+    "searched_time": 1796515800,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -166,7 +169,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796458274,
+    "searched_time": 1796515824,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -181,7 +184,7 @@
    },
    {
     "query": "유즈하 리코 밤을 달리다",
-    "searched_time": 1796458302,
+    "searched_time": 1796515850,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -190,6 +193,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796487084
+  "searched_time": 1796515896
  }
 }
