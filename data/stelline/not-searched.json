@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-06T20:15:56.447Z",
+ "fetchedAt": "2026-12-07T00:41:58.170Z",
  "data": {
   "all_songs": [
    {
@@ -8,16 +8,8 @@
     "video_id": "KmH0RhhenzE"
    },
    {
-    "query": "나나 논블레스오브리주",
-    "video_id": "YXIz7U42pgk"
-   },
-   {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
-   },
-   {
-    "query": "린 toxic till the end",
-    "video_id": "rFOYNcD51S0"
    },
    {
     "query": "마시로 구르는 바위 네게 아침이 내린다",
@@ -34,17 +26,13 @@
    {
     "query": "아카네 리제 바니걸",
     "video_id": "SIBtVNjRois"
-   },
-   {
-    "query": "히나 별빛걸음",
-    "video_id": "P59bE-v1Txo"
    }
   ],
   "cover_matches": [
    {
-    "fallback_query": "나나 drivers license cover",
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
+    "fallback_query": "나나 희극 cover",
+    "query": "나나 희극",
+    "video_id": "gkmnG2pWzys"
    },
    {
     "fallback_query": "리제 괴수의꽃노래 cover",
@@ -70,6 +58,11 @@
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "시부키 나나 울려퍼져라 cover",
+    "query": "시부키 나나 울려퍼져라",
+    "video_id": "6gEc7lUi6xs"
    },
    {
     "fallback_query": "유니 오네가이달링 cover",
@@ -115,7 +108,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796544553,
+    "searched_time": 1796602148,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -180,7 +173,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796544525,
+    "searched_time": 1796602124,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -199,6 +192,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796573499
+  "searched_time": 1796602249
  }
 }
