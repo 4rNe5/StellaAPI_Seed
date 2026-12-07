@@ -1,19 +1,19 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-07T04:09:44.076Z",
+ "fetchedAt": "2026-12-07T12:11:45.761Z",
  "data": {
   "all_songs": [
    {
-    "query": "나나 deja vu",
-    "video_id": "KmH0RhhenzE"
+    "query": "나나 논블레스오브리주",
+    "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
    },
    {
-    "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "video_id": "SiBzI2htX2o"
+    "query": "린 toxic till the end",
+    "video_id": "rFOYNcD51S0"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -29,6 +29,11 @@
    }
   ],
   "cover_matches": [
+   {
+    "fallback_query": "나나 deja vu cover",
+    "query": "나나 deja vu",
+    "video_id": "KmH0RhhenzE"
+   },
    {
     "fallback_query": "나나 희극 cover",
     "query": "나나 희극",
@@ -103,7 +108,7 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796544602,
+    "searched_time": 1796631087,
     "video_id": "YXIz7U42pgk"
    },
    {
@@ -143,7 +148,7 @@
    },
    {
     "query": "린 toxic till the end",
-    "searched_time": 1796544477,
+    "searched_time": 1796631063,
     "video_id": "rFOYNcD51S0"
    },
    {
@@ -158,7 +163,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796573424,
+    "searched_time": 1796630987,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -168,7 +173,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796573450,
+    "searched_time": 1796631014,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -192,6 +197,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796602249
+  "searched_time": 1796631087
  }
 }
