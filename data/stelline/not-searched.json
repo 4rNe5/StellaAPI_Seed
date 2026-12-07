@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-07T12:11:45.761Z",
+ "fetchedAt": "2026-12-07T20:15:10.144Z",
  "data": {
   "all_songs": [
    {
@@ -20,12 +20,20 @@
     "video_id": "WnCMBCpENio"
    },
    {
+    "query": "시부키 tomato time",
+    "video_id": "O6q5n_-uq90"
+   },
+   {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
    },
    {
     "query": "아카네 리제 바니걸",
     "video_id": "SIBtVNjRois"
+   },
+   {
+    "query": "유니 오네가이달링",
+    "video_id": "bRa_zAaaCCE"
    }
   ],
   "cover_matches": [
@@ -35,9 +43,9 @@
     "video_id": "KmH0RhhenzE"
    },
    {
-    "fallback_query": "나나 희극 cover",
-    "query": "나나 희극",
-    "video_id": "gkmnG2pWzys"
+    "fallback_query": "나나 drivers license cover",
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
    },
    {
     "fallback_query": "리제 괴수의꽃노래 cover",
@@ -60,19 +68,14 @@
     "video_id": "xKA5wKYMFhM"
    },
    {
+    "fallback_query": "리코 밤을 달리다 cover",
+    "query": "리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
+   },
+   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
-   },
-   {
-    "fallback_query": "시부키 나나 울려퍼져라 cover",
-    "query": "시부키 나나 울려퍼져라",
-    "video_id": "6gEc7lUi6xs"
-   },
-   {
-    "fallback_query": "유니 오네가이달링 cover",
-    "query": "유니 오네가이달링",
-    "video_id": "bRa_zAaaCCE"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -113,7 +116,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796602148,
+    "searched_time": 1796659769,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -168,7 +171,7 @@
    },
    {
     "query": "시부키 tomato time",
-    "searched_time": 1796486900,
+    "searched_time": 1796659861,
     "video_id": "O6q5n_-uq90"
    },
    {
@@ -178,12 +181,12 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796602124,
+    "searched_time": 1796659742,
     "video_id": "SIBtVNjRois"
    },
    {
     "query": "유니 오네가이달링",
-    "searched_time": 1796487084,
+    "searched_time": 1796659835,
     "video_id": "bRa_zAaaCCE"
    },
    {
@@ -197,6 +200,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796631087
+  "searched_time": 1796659881
  }
 }
