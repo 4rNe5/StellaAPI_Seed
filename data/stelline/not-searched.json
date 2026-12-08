@@ -1,19 +1,23 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-07T20:15:10.144Z",
+ "fetchedAt": "2026-12-08T04:08:56.405Z",
  "data": {
   "all_songs": [
-   {
-    "query": "나나 논블레스오브리주",
-    "video_id": "YXIz7U42pgk"
-   },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
    },
    {
-    "query": "린 toxic till the end",
-    "video_id": "rFOYNcD51S0"
+    "query": "나나 희극",
+    "video_id": "gkmnG2pWzys"
+   },
+   {
+    "query": "리제 괴수의꽃노래",
+    "video_id": "yCVZq40vqLk"
+   },
+   {
+    "query": "리제 발묘",
+    "video_id": "R_B4tmy2DVA"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -38,19 +42,9 @@
   ],
   "cover_matches": [
    {
-    "fallback_query": "나나 deja vu cover",
-    "query": "나나 deja vu",
-    "video_id": "KmH0RhhenzE"
-   },
-   {
     "fallback_query": "나나 drivers license cover",
     "query": "나나 drivers license",
     "video_id": "SUJm8SX87DY"
-   },
-   {
-    "fallback_query": "리제 괴수의꽃노래 cover",
-    "query": "리제 괴수의꽃노래",
-    "video_id": "yCVZq40vqLk"
    },
    {
     "fallback_query": "리제 프로포즈 cover",
@@ -121,12 +115,12 @@
    },
    {
     "query": "나나 희극",
-    "searched_time": 1796198950,
+    "searched_time": 1796688706,
     "video_id": "gkmnG2pWzys"
    },
    {
     "query": "리제 괴수의꽃노래",
-    "searched_time": 1796515691,
+    "searched_time": 1796688499,
     "video_id": "yCVZq40vqLk"
    },
    {
@@ -136,7 +130,7 @@
    },
    {
     "query": "리제 발묘",
-    "searched_time": 1796429423,
+    "searched_time": 1796688681,
     "video_id": "R_B4tmy2DVA"
    },
    {
@@ -166,7 +160,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796630987,
+    "searched_time": 1796688609,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -176,7 +170,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796631014,
+    "searched_time": 1796688635,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -200,6 +194,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796659881
+  "searched_time": 1796688706
  }
 }
