@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-08T06:16:18.249Z",
+ "fetchedAt": "2026-12-08T12:09:07.740Z",
  "data": {
   "all_songs": [
+   {
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
+   },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
@@ -18,6 +22,14 @@
    {
     "query": "리제 발묘",
     "video_id": "R_B4tmy2DVA"
+   },
+   {
+    "query": "리제 프로포즈",
+    "video_id": "icR-Tg7YZwY"
+   },
+   {
+    "query": "리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -36,21 +48,11 @@
     "video_id": "SIBtVNjRois"
    },
    {
-    "query": "유니 오네가이달링",
-    "video_id": "bRa_zAaaCCE"
+    "query": "히나 별빛걸음",
+    "video_id": "P59bE-v1Txo"
    }
   ],
   "cover_matches": [
-   {
-    "fallback_query": "나나 drivers license cover",
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
-   },
-   {
-    "fallback_query": "리제 프로포즈 cover",
-    "query": "리제 프로포즈",
-    "video_id": "icR-Tg7YZwY"
-   },
    {
     "fallback_query": "리코 래빗홀 cover",
     "query": "리코 래빗홀",
@@ -62,14 +64,14 @@
     "video_id": "xKA5wKYMFhM"
    },
    {
-    "fallback_query": "리코 밤을 달리다 cover",
-    "query": "리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "시부키 나나 울려퍼져라 cover",
+    "query": "시부키 나나 울려퍼져라",
+    "video_id": "6gEc7lUi6xs"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -100,7 +102,7 @@
    },
    {
     "query": "나나 drivers license",
-    "searched_time": 1796198922,
+    "searched_time": 1796717300,
     "video_id": "SUJm8SX87DY"
    },
    {
@@ -110,7 +112,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796659769,
+    "searched_time": 1796717373,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -135,12 +137,12 @@
    },
    {
     "query": "리제 프로포즈",
-    "searched_time": 1796198870,
+    "searched_time": 1796717421,
     "video_id": "icR-Tg7YZwY"
    },
    {
     "query": "리코 밤을 달리다",
-    "searched_time": 1796141338,
+    "searched_time": 1796717471,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -165,7 +167,7 @@
    },
    {
     "query": "시부키 tomato time",
-    "searched_time": 1796659861,
+    "searched_time": 1796717447,
     "video_id": "O6q5n_-uq90"
    },
    {
@@ -175,7 +177,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796659742,
+    "searched_time": 1796717346,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -190,10 +192,10 @@
    },
    {
     "query": "히나 별빛걸음",
-    "searched_time": 1796544627,
+    "searched_time": 1796717498,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796688706
+  "searched_time": 1796717498
  }
 }
