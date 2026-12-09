@@ -1,27 +1,27 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-09T12:09:30.980Z",
+ "fetchedAt": "2026-12-09T20:15:09.862Z",
  "data": {
   "all_songs": [
    {
-    "query": "나나 deja vu",
-    "video_id": "KmH0RhhenzE"
-   },
-   {
-    "query": "나나 논블레스오브리주",
-    "video_id": "YXIz7U42pgk"
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
    },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
    },
    {
+    "query": "리제 괴수의꽃노래",
+    "video_id": "yCVZq40vqLk"
+   },
+   {
     "query": "리제 바니걸",
     "video_id": "SIBtVNjRois"
    },
    {
-    "query": "리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
+    "query": "리제 프로포즈",
+    "video_id": "icR-Tg7YZwY"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -38,19 +38,14 @@
   ],
   "cover_matches": [
    {
-    "fallback_query": "나나 drivers license cover",
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
+    "fallback_query": "나나 논블레스오브리주 cover",
+    "query": "나나 논블레스오브리주",
+    "video_id": "YXIz7U42pgk"
    },
    {
     "fallback_query": "나나 희극 cover",
     "query": "나나 희극",
     "video_id": "gkmnG2pWzys"
-   },
-   {
-    "fallback_query": "리제 프로포즈 cover",
-    "query": "리제 프로포즈",
-    "video_id": "icR-Tg7YZwY"
    },
    {
     "fallback_query": "리코 래빗홀 cover",
@@ -63,6 +58,11 @@
     "video_id": "xKA5wKYMFhM"
    },
    {
+    "fallback_query": "리코 밤을 달리다 cover",
+    "query": "리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
+   },
+   {
     "fallback_query": "린 toxic till the end cover",
     "query": "린 toxic till the end",
     "video_id": "rFOYNcD51S0"
@@ -71,6 +71,11 @@
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "메리 도쿄테디베어 cover",
+    "query": "메리 도쿄테디베어",
+    "video_id": "rKQptWhAvO0"
    },
    {
     "fallback_query": "시부키 나나 울려퍼져라 cover",
@@ -106,7 +111,7 @@
    },
    {
     "query": "나나 drivers license",
-    "searched_time": 1796717300,
+    "searched_time": 1796832499,
     "video_id": "SUJm8SX87DY"
    },
    {
@@ -116,7 +121,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796775023,
+    "searched_time": 1796832573,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -126,7 +131,7 @@
    },
    {
     "query": "리제 괴수의꽃노래",
-    "searched_time": 1796688499,
+    "searched_time": 1796832686,
     "video_id": "yCVZq40vqLk"
    },
    {
@@ -141,7 +146,7 @@
    },
    {
     "query": "리제 프로포즈",
-    "searched_time": 1796717421,
+    "searched_time": 1796832620,
     "video_id": "icR-Tg7YZwY"
    },
    {
@@ -181,7 +186,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796774998,
+    "searched_time": 1796832544,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -200,6 +205,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796803900
+  "searched_time": 1796832686
  }
 }
