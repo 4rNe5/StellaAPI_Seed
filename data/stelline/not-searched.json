@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-09T04:09:21.091Z",
+ "fetchedAt": "2026-12-09T12:09:30.980Z",
  "data": {
   "all_songs": [
    {
@@ -16,16 +16,12 @@
     "video_id": "Zetk77I6_s8"
    },
    {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
+   {
     "query": "리코 밤을 달리다",
     "video_id": "lBtlpVXmbYY"
-   },
-   {
-    "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "video_id": "SiBzI2htX2o"
-   },
-   {
-    "query": "메리 도쿄테디베어",
-    "video_id": "rKQptWhAvO0"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -38,10 +34,6 @@
    {
     "query": "아카네 리제 바니걸",
     "video_id": "SIBtVNjRois"
-   },
-   {
-    "query": "유니 오네가이달링",
-    "video_id": "bRa_zAaaCCE"
    }
   ],
   "cover_matches": [
@@ -51,9 +43,9 @@
     "video_id": "SUJm8SX87DY"
    },
    {
-    "fallback_query": "리제 괴수의꽃노래 cover",
-    "query": "리제 괴수의꽃노래",
-    "video_id": "yCVZq40vqLk"
+    "fallback_query": "나나 희극 cover",
+    "query": "나나 희극",
+    "video_id": "gkmnG2pWzys"
    },
    {
     "fallback_query": "리제 프로포즈 cover",
@@ -69,6 +61,11 @@
     "fallback_query": "리코 마시로 악마가아닌걸 cover",
     "query": "리코 마시로 악마가아닌걸",
     "video_id": "xKA5wKYMFhM"
+   },
+   {
+    "fallback_query": "린 toxic till the end cover",
+    "query": "린 toxic till the end",
+    "video_id": "rFOYNcD51S0"
    },
    {
     "fallback_query": "마시로 린 메이드지상주의 cover",
@@ -134,7 +131,7 @@
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1796314310,
+    "searched_time": 1796803900,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -169,7 +166,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796746191,
+    "searched_time": 1796803803,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -179,7 +176,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796746215,
+    "searched_time": 1796803830,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -203,6 +200,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796775091
+  "searched_time": 1796803900
  }
 }
