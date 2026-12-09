@@ -1,19 +1,19 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-08T20:15:39.974Z",
+ "fetchedAt": "2026-12-09T03:56:15.782Z",
  "data": {
   "all_songs": [
    {
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
+    "query": "나나 deja vu",
+    "video_id": "KmH0RhhenzE"
+   },
+   {
+    "query": "나나 논블레스오브리주",
+    "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
-   },
-   {
-    "query": "리제 프로포즈",
-    "video_id": "icR-Tg7YZwY"
    },
    {
     "query": "리코 밤을 달리다",
@@ -32,10 +32,6 @@
     "video_id": "WnCMBCpENio"
    },
    {
-    "query": "시부키 tomato time",
-    "video_id": "O6q5n_-uq90"
-   },
-   {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
    },
@@ -46,17 +42,23 @@
    {
     "query": "유니 오네가이달링",
     "video_id": "bRa_zAaaCCE"
-   },
-   {
-    "query": "히나 별빛걸음",
-    "video_id": "P59bE-v1Txo"
    }
   ],
   "cover_matches": [
    {
+    "fallback_query": "나나 drivers license cover",
+    "query": "나나 drivers license",
+    "video_id": "SUJm8SX87DY"
+   },
+   {
     "fallback_query": "리제 괴수의꽃노래 cover",
     "query": "리제 괴수의꽃노래",
     "video_id": "yCVZq40vqLk"
+   },
+   {
+    "fallback_query": "리제 프로포즈 cover",
+    "query": "리제 프로포즈",
+    "video_id": "icR-Tg7YZwY"
    },
    {
     "fallback_query": "리코 래빗홀 cover",
@@ -102,7 +104,7 @@
   "recent": [
    {
     "query": "나나 deja vu",
-    "searched_time": 1796573295,
+    "searched_time": 1796774888,
     "video_id": "KmH0RhhenzE"
    },
    {
@@ -112,12 +114,12 @@
    },
    {
     "query": "나나 논블레스오브리주",
-    "searched_time": 1796631087,
+    "searched_time": 1796774912,
     "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796717373,
+    "searched_time": 1796775023,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -147,7 +149,7 @@
    },
    {
     "query": "리코 밤을 달리다",
-    "searched_time": 1796717471,
+    "searched_time": 1796775091,
     "video_id": "lBtlpVXmbYY"
    },
    {
@@ -182,7 +184,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796717346,
+    "searched_time": 1796774998,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -201,6 +203,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796746288
+  "searched_time": 1796775091
  }
 }
