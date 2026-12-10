@@ -8793,10 +8793,10 @@
   "fallbackQuery": "칸나 Cookie cover",
   "fallbackRank": null,
   "status": "hidden",
-  "resultCount": 18,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:14.884Z",
+  "checkedAt": "2026-12-10T04:08:11.729Z",
   "history": [
    [
     "2026-11-01T15:08:07.853Z",
@@ -9454,6 +9454,12 @@
    ],
    [
     "2026-12-09T20:08:14.884Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:11.729Z",
     null,
     null,
     "KR"
@@ -10980,14 +10986,14 @@
  },
  "1653": {
   "query": "스텔라이브 milky way",
-  "rank": 2,
+  "rank": 1,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 19,
+  "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:42.729Z",
+  "checkedAt": "2026-12-10T04:08:22.510Z",
   "history": [
    [
     "2026-11-02T14:37:00.889Z",
@@ -11306,6 +11312,12 @@
     2,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:08:22.510Z",
+    1,
+    null,
+    "KR"
    ]
   ]
  },
@@ -11318,7 +11330,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:50.556Z",
+  "checkedAt": "2026-12-10T04:07:47.038Z",
   "history": [
    [
     "2026-11-02T14:37:28.455Z",
@@ -11973,6 +11985,12 @@
     2,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:47.038Z",
+    2,
+    null,
+    "KR"
    ]
   ]
  },
@@ -11985,7 +12003,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:53.653Z",
+  "checkedAt": "2026-12-10T04:07:49.608Z",
   "history": [
    [
     "2026-11-01T15:06:00.871Z",
@@ -12655,6 +12673,12 @@
    ],
    [
     "2026-12-09T20:07:53.653Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:49.608Z",
     2,
     null,
     "KR"
@@ -13423,7 +13447,7 @@
   "resultCount": 19,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:18.113Z",
+  "checkedAt": "2026-12-10T04:08:14.581Z",
   "history": [
    [
     "2026-11-01T15:06:15.585Z",
@@ -14135,6 +14159,12 @@
    ],
    [
     "2026-12-09T20:08:18.113Z",
+    7,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:14.581Z",
     7,
     null,
     "KR"
@@ -15649,14 +15679,14 @@
  },
  "2146": {
   "query": "리제 괴수의꽃노래",
-  "rank": 1,
-  "fallbackQuery": null,
-  "fallbackRank": null,
-  "status": "visible",
-  "resultCount": 17,
+  "rank": null,
+  "fallbackQuery": "리제 괴수의꽃노래 cover",
+  "fallbackRank": 1,
+  "status": "cover_only",
+  "resultCount": 13,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:42.374Z",
+  "checkedAt": "2026-12-10T04:07:41.812Z",
   "history": [
    [
     "2026-11-02T14:36:55.023Z",
@@ -16286,6 +16316,12 @@
     "2026-12-09T20:07:42.374Z",
     1,
     null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:41.812Z",
+    null,
+    1,
     "KR"
    ]
   ]
@@ -18292,14 +18328,14 @@
  },
  "2440": {
   "query": "칸나 역광",
-  "rank": 1,
+  "rank": 2,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:26.016Z",
+  "checkedAt": "2026-12-10T04:08:17.527Z",
   "history": [
    [
     "2026-11-01T15:04:41.039Z",
@@ -18628,6 +18664,12 @@
    [
     "2026-12-09T20:08:26.016Z",
     1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:17.527Z",
+    2,
     null,
     "KR"
    ]
@@ -21419,7 +21461,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:53.061Z",
+  "checkedAt": "2026-12-10T04:07:49.397Z",
   "history": [
    [
     "2026-11-02T14:36:22.542Z",
@@ -22071,6 +22113,12 @@
    ],
    [
     "2026-12-09T20:07:53.061Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:49.397Z",
     2,
     null,
     "KR"
@@ -28086,7 +28134,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:07.859Z",
+  "checkedAt": "2026-12-10T04:08:04.351Z",
   "history": [
    [
     "2026-11-01T15:02:53.696Z",
@@ -28756,6 +28804,12 @@
    ],
    [
     "2026-12-09T20:08:07.859Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:04.351Z",
     null,
     1,
     "KR"
@@ -36282,7 +36336,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:02.870Z",
+  "checkedAt": "2026-12-10T04:07:59.995Z",
   "history": [
    [
     "2026-11-01T15:09:00.912Z",
@@ -36958,6 +37012,12 @@
    ],
    [
     "2026-12-09T20:08:02.870Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:59.995Z",
     null,
     1,
     "KR"
@@ -40018,10 +40078,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 13,
+  "resultCount": 15,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T04:09:01.919Z",
+  "checkedAt": "2026-12-10T04:08:33.531Z",
   "history": [
    [
     "2026-11-02T14:36:30.499Z",
@@ -40271,6 +40331,12 @@
    ],
    [
     "2026-12-09T04:09:01.919Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:33.531Z",
     1,
     null,
     "KR"
@@ -50632,10 +50698,10 @@
   "fallbackQuery": "리제 프로포즈 cover",
   "fallbackRank": 1,
   "status": "cover_only",
-  "resultCount": 18,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:47.823Z",
+  "checkedAt": "2026-12-10T04:07:46.231Z",
   "history": [
    [
     "2026-11-01T15:08:23.076Z",
@@ -51302,6 +51368,12 @@
     null,
     1,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:46.231Z",
+    null,
+    1,
+    "KR"
    ]
   ]
  },
@@ -51808,7 +51880,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:38.861Z",
+  "checkedAt": "2026-12-10T04:07:37.436Z",
   "history": [
    [
     "2026-11-02T14:38:04.027Z",
@@ -52475,6 +52547,12 @@
     null,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:37.436Z",
+    null,
+    null,
+    "KR"
    ]
   ]
  },
@@ -52734,7 +52812,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T04:08:59.618Z",
+  "checkedAt": "2026-12-10T04:08:31.034Z",
   "history": [
    [
     "2026-11-02T14:34:33.749Z",
@@ -53260,6 +53338,12 @@
    ],
    [
     "2026-12-09T04:08:59.618Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:31.034Z",
     1,
     null,
     "KR"
@@ -56292,14 +56376,14 @@
  },
  "8958": {
   "query": "리제 발묘",
-  "rank": null,
-  "fallbackQuery": "리제 발묘 cover",
-  "fallbackRank": 1,
-  "status": "cover_only",
-  "resultCount": 16,
+  "rank": 1,
+  "fallbackQuery": null,
+  "fallbackRank": null,
+  "status": "visible",
+  "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:28.315Z",
+  "checkedAt": "2026-12-10T04:08:19.763Z",
   "history": [
    [
     "2026-11-02T14:34:32.537Z",
@@ -56947,6 +57031,12 @@
     "2026-12-09T20:08:28.315Z",
     null,
     1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:19.763Z",
+    1,
+    null,
     "KR"
    ]
   ]
@@ -59499,10 +59589,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 17,
+  "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:50.436Z",
+  "checkedAt": "2026-12-10T04:07:44.421Z",
   "history": [
    [
     "2026-11-02T14:34:04.978Z",
@@ -60157,6 +60247,12 @@
     2,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:44.421Z",
+    2,
+    null,
+    "KR"
    ]
   ]
  },
@@ -60675,7 +60771,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:10:13.454Z",
+  "checkedAt": "2026-12-10T04:08:25.929Z",
   "history": [
    [
     "2026-11-05T12:13:35.898Z",
@@ -61309,6 +61405,12 @@
    ],
    [
     "2026-12-09T20:10:13.454Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:25.929Z",
     null,
     null,
     "KR"
@@ -62321,10 +62423,10 @@
   "fallbackQuery": "후야 chewing luv cover",
   "fallbackRank": null,
   "status": "hidden",
-  "resultCount": 10,
+  "resultCount": 5,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:10:13.702Z",
+  "checkedAt": "2026-12-10T04:08:28.058Z",
   "history": [
    [
     "2026-11-02T14:34:01.392Z",
@@ -62820,6 +62922,12 @@
    ],
    [
     "2026-12-09T20:10:13.702Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:28.058Z",
     null,
     null,
     "KR"
@@ -64082,7 +64190,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:10.655Z",
+  "checkedAt": "2026-12-10T04:08:07.178Z",
   "history": [
    [
     "2026-11-01T14:57:47.313Z",
@@ -64752,6 +64860,12 @@
    ],
    [
     "2026-12-09T20:08:10.655Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:07.178Z",
     null,
     1,
     "KR"
@@ -66776,10 +66890,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 18,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:05.787Z",
+  "checkedAt": "2026-12-10T04:08:02.310Z",
   "history": [
    [
     "2026-11-01T14:57:03.841Z",
@@ -67083,6 +67197,12 @@
    ],
    [
     "2026-12-09T20:08:05.787Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:02.310Z",
     2,
     null,
     "KR"
@@ -68604,7 +68724,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:40.014Z",
+  "checkedAt": "2026-12-10T04:07:37.856Z",
   "history": [
    [
     "2026-11-02T14:33:46.973Z",
@@ -69292,6 +69412,12 @@
    ],
    [
     "2026-12-09T20:07:40.014Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:37.856Z",
     1,
     null,
     "KR"
@@ -70307,7 +70433,7 @@
   "resultCount": 16,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:37.121Z",
+  "checkedAt": "2026-12-10T04:07:35.526Z",
   "history": [
    [
     "2026-11-02T14:33:35.351Z",
@@ -70953,6 +71079,12 @@
    ],
    [
     "2026-12-09T20:07:37.121Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:35.526Z",
     1,
     null,
     "KR"
@@ -72141,7 +72273,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:57.455Z",
+  "checkedAt": "2026-12-10T04:07:54.108Z",
   "history": [
    [
     "2026-11-02T14:33:40.893Z",
@@ -72793,6 +72925,12 @@
    ],
    [
     "2026-12-09T20:07:57.455Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:54.108Z",
     null,
     1,
     "KR"
@@ -75048,14 +75186,14 @@
  },
  "12873": {
   "query": "리제 청록",
-  "rank": 1,
+  "rank": 2,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 18,
+  "resultCount": 16,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:28.535Z",
+  "checkedAt": "2026-12-10T04:08:20.669Z",
   "history": [
    [
     "2026-11-01T14:55:23.937Z",
@@ -75360,6 +75498,12 @@
    [
     "2026-12-09T20:08:28.535Z",
     1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:20.669Z",
+    2,
     null,
     "KR"
    ]
@@ -78329,14 +78473,14 @@
  },
  "13630": {
   "query": "나나 논블레스오브리주",
-  "rank": 1,
-  "fallbackQuery": null,
-  "fallbackRank": null,
-  "status": "visible",
+  "rank": null,
+  "fallbackQuery": "나나 논블레스오브리주 cover",
+  "fallbackRank": 1,
+  "status": "cover_only",
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T04:08:44.893Z",
+  "checkedAt": "2026-12-10T04:08:30.753Z",
   "history": [
    [
     "2026-11-02T14:33:14.561Z",
@@ -78996,6 +79140,12 @@
     "2026-12-09T04:08:44.893Z",
     1,
     null,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:30.753Z",
+    null,
+    1,
     "KR"
    ]
   ]
@@ -79759,10 +79909,10 @@
   "fallbackQuery": "마시로 구르는 바위 네게 아침이 내린다 cover",
   "fallbackRank": 1,
   "status": "cover_only",
-  "resultCount": 15,
+  "resultCount": 16,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:43.026Z",
+  "checkedAt": "2026-12-10T04:07:42.241Z",
   "history": [
    [
     "2026-11-01T14:53:06.122Z",
@@ -80423,6 +80573,12 @@
     null,
     1,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:42.241Z",
+    null,
+    1,
+    "KR"
    ]
   ]
  },
@@ -80950,10 +81106,10 @@
   "fallbackQuery": "시부키 모시모시 cover",
   "fallbackRank": null,
   "status": "hidden",
-  "resultCount": 16,
+  "resultCount": 15,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:16.245Z",
+  "checkedAt": "2026-12-10T04:08:13.361Z",
   "history": [
    [
     "2026-11-02T14:33:34.615Z",
@@ -81620,6 +81776,12 @@
     null,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:08:13.361Z",
+    null,
+    null,
+    "KR"
    ]
   ]
  },
@@ -81891,7 +82053,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:07:57.814Z",
+  "checkedAt": "2026-12-10T04:07:54.562Z",
   "history": [
    [
     "2026-11-01T14:54:08.619Z",
@@ -82564,6 +82726,12 @@
     null,
     null,
     "KR"
+   ],
+   [
+    "2026-12-10T04:07:54.562Z",
+    null,
+    null,
+    "KR"
    ]
   ]
  },
@@ -83070,7 +83238,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:12.075Z",
+  "checkedAt": "2026-12-10T04:08:08.695Z",
   "history": [
    [
     "2026-11-01T14:53:54.358Z",
@@ -83740,6 +83908,12 @@
    ],
    [
     "2026-12-09T20:08:12.075Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:08.695Z",
     null,
     1,
     "KR"
@@ -84977,7 +85151,7 @@
   "resultCount": 0,
   "noResults": true,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:02.364Z",
+  "checkedAt": "2026-12-10T04:07:59.434Z",
   "history": [
    [
     "2026-11-01T14:53:32.759Z",
@@ -85647,6 +85821,12 @@
    ],
    [
     "2026-12-09T20:08:02.364Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:07:59.434Z",
     null,
     1,
     "KR"
@@ -86491,14 +86671,14 @@
  },
  "14693": {
   "query": "메리 도쿄테디베어",
-  "rank": null,
-  "fallbackQuery": "메리 도쿄테디베어 cover",
-  "fallbackRank": 1,
-  "status": "cover_only",
-  "resultCount": 15,
+  "rank": 1,
+  "fallbackQuery": null,
+  "fallbackRank": null,
+  "status": "visible",
+  "resultCount": 13,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-09T20:08:23.350Z",
+  "checkedAt": "2026-12-10T04:08:16.876Z",
   "history": [
    [
     "2026-11-02T14:33:05.326Z",
@@ -87176,6 +87356,12 @@
     "2026-12-09T20:08:23.350Z",
     null,
     1,
+    "KR"
+   ],
+   [
+    "2026-12-10T04:08:16.876Z",
+    1,
+    null,
     "KR"
    ]
   ]

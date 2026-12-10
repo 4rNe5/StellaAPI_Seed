@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-09T20:15:09.862Z",
+ "fetchedAt": "2026-12-10T04:08:54.083Z",
  "data": {
   "all_songs": [
    {
@@ -14,10 +14,6 @@
    {
     "query": "리제 괴수의꽃노래",
     "video_id": "yCVZq40vqLk"
-   },
-   {
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
    },
    {
     "query": "리제 프로포즈",
@@ -38,16 +34,6 @@
   ],
   "cover_matches": [
    {
-    "fallback_query": "나나 논블레스오브리주 cover",
-    "query": "나나 논블레스오브리주",
-    "video_id": "YXIz7U42pgk"
-   },
-   {
-    "fallback_query": "나나 희극 cover",
-    "query": "나나 희극",
-    "video_id": "gkmnG2pWzys"
-   },
-   {
     "fallback_query": "리코 래빗홀 cover",
     "query": "리코 래빗홀",
     "video_id": "y84L-0bz4zo"
@@ -63,11 +49,6 @@
     "video_id": "lBtlpVXmbYY"
    },
    {
-    "fallback_query": "린 toxic till the end cover",
-    "query": "린 toxic till the end",
-    "video_id": "rFOYNcD51S0"
-   },
-   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
@@ -76,11 +57,6 @@
     "fallback_query": "메리 도쿄테디베어 cover",
     "query": "메리 도쿄테디베어",
     "video_id": "rKQptWhAvO0"
-   },
-   {
-    "fallback_query": "시부키 나나 울려퍼져라 cover",
-    "query": "시부키 나나 울려퍼져라",
-    "video_id": "6gEc7lUi6xs"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -171,7 +147,7 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1796803803,
+    "searched_time": 1796861421,
     "video_id": "WnCMBCpENio"
    },
    {
@@ -181,7 +157,7 @@
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1796803830,
+    "searched_time": 1796861448,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -205,6 +181,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796832686
+  "searched_time": 1796861472
  }
 }
