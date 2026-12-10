@@ -1,23 +1,15 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-10T07:56:07.392Z",
+ "fetchedAt": "2026-12-10T12:09:05.464Z",
  "data": {
   "all_songs": [
-   {
-    "query": "나나 drivers license",
-    "video_id": "SUJm8SX87DY"
-   },
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
    },
    {
-    "query": "리제 괴수의꽃노래",
-    "video_id": "yCVZq40vqLk"
-   },
-   {
-    "query": "리제 프로포즈",
-    "video_id": "icR-Tg7YZwY"
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -44,19 +36,9 @@
     "video_id": "xKA5wKYMFhM"
    },
    {
-    "fallback_query": "리코 밤을 달리다 cover",
-    "query": "리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
-   },
-   {
-    "fallback_query": "메리 도쿄테디베어 cover",
-    "query": "메리 도쿄테디베어",
-    "video_id": "rKQptWhAvO0"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -97,7 +79,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796832573,
+    "searched_time": 1796890249,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -112,7 +94,7 @@
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1796803900,
+    "searched_time": 1796890297,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -162,7 +144,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796832544,
+    "searched_time": 1796890223,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -181,6 +163,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796861472
+  "searched_time": 1796890297
  }
 }
