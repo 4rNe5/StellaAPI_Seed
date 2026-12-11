@@ -1,12 +1,8 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-11T09:27:29.647Z",
+ "fetchedAt": "2026-12-11T12:08:59.359Z",
  "data": {
   "all_songs": [
-   {
-    "query": "나나 후야 오츠카레summer",
-    "video_id": "Zetk77I6_s8"
-   },
    {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
@@ -77,11 +73,6 @@
     "query": "나나 논블레스오브리주",
     "searched_time": 1796774912,
     "video_id": "YXIz7U42pgk"
-   },
-   {
-    "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796947848,
-    "video_id": "Zetk77I6_s8"
    },
    {
     "query": "나나 희극",

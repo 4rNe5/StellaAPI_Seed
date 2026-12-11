@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-11T09:27:29.246Z",
+ "fetchedAt": "2026-12-11T12:08:59.009Z",
  "data": [
   {
    "checked_at": 1796025620,
@@ -213,10 +213,10 @@
    "video_id": "td73oLSQug0"
   },
   {
-   "checked_at": 1796947848,
+   "checked_at": null,
    "fallback_query": null,
-   "query": "나나 후야 오츠카레summer",
-   "state": "blocked",
+   "query": "나나 후야 오츠카레 서머",
+   "state": "unchecked",
    "video_id": "Zetk77I6_s8"
   },
   {
