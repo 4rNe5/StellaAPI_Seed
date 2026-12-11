@@ -1,15 +1,11 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-10T20:15:12.363Z",
+ "fetchedAt": "2026-12-11T04:09:04.666Z",
  "data": {
   "all_songs": [
    {
     "query": "나나 후야 오츠카레summer",
     "video_id": "Zetk77I6_s8"
-   },
-   {
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
@@ -25,6 +21,11 @@
    }
   ],
   "cover_matches": [
+   {
+    "fallback_query": "리제 바니걸 cover",
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "fallback_query": "리코 래빗홀 cover",
     "query": "리코 래빗홀",
@@ -79,7 +80,7 @@
    },
    {
     "query": "나나 후야 오츠카레summer",
-    "searched_time": 1796890249,
+    "searched_time": 1796947848,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -144,7 +145,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796890223,
+    "searched_time": 1796947820,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -163,6 +164,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796919075
+  "searched_time": 1796947882
  }
 }
