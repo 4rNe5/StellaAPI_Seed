@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-11T12:08:59.359Z",
+ "fetchedAt": "2026-12-11T20:15:27.489Z",
  "data": {
   "all_songs": [
+   {
+    "query": "나나 후야 오츠카레 서머",
+    "video_id": "Zetk77I6_s8"
+   },
    {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
@@ -75,6 +79,11 @@
     "video_id": "YXIz7U42pgk"
    },
    {
+    "query": "나나 후야 오츠카레 서머",
+    "searched_time": 1797005388,
+    "video_id": "Zetk77I6_s8"
+   },
+   {
     "query": "나나 희극",
     "searched_time": 1796688706,
     "video_id": "gkmnG2pWzys"
@@ -136,7 +145,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1796947820,
+    "searched_time": 1797005437,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -155,6 +164,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1796976675
+  "searched_time": 1797005505
  }
 }
