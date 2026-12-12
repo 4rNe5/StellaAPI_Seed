@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-12T09:57:09.779Z",
+ "fetchedAt": "2026-12-12T12:08:55.175Z",
  "data": [
   {
    "checked_at": 1796025620,
@@ -176,6 +176,13 @@
    "query": "나나 인앤양",
    "state": "visible",
    "video_id": "PcM0MCXeWgE"
+  },
+  {
+   "checked_at": null,
+   "fallback_query": null,
+   "query": "나나 잠드는거리",
+   "state": "unchecked",
+   "video_id": "TCPva25tZg8"
   },
   {
    "checked_at": 1796054485,
