@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-12T04:08:54.383Z",
+ "fetchedAt": "2026-12-12T09:57:10.262Z",
  "data": {
   "all_songs": [
    {
@@ -14,10 +14,6 @@
    {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
-   },
-   {
-    "query": "아카네 리제 바니걸",
-    "video_id": "SIBtVNjRois"
    }
   ],
   "cover_matches": [
@@ -40,6 +36,11 @@
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "아카네 리제 바니걸 cover",
+    "query": "아카네 리제 바니걸",
+    "video_id": "SIBtVNjRois"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -80,7 +81,7 @@
    },
    {
     "query": "나나 후야 오츠카레 서머",
-    "searched_time": 1797005388,
+    "searched_time": 1797062930,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -164,6 +165,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1797034233
+  "searched_time": 1797063036
  }
 }
