@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-12T20:14:56.863Z",
+ "fetchedAt": "2026-12-13T04:08:40.552Z",
  "data": {
   "all_songs": [
    {
@@ -14,6 +14,10 @@
    {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
+   },
+   {
+    "query": "아카네 리제 바니걸",
+    "video_id": "SIBtVNjRois"
    }
   ],
   "cover_matches": [
@@ -36,11 +40,6 @@
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
-   },
-   {
-    "fallback_query": "아카네 리제 바니걸 cover",
-    "query": "아카네 리제 바니걸",
-    "video_id": "SIBtVNjRois"
    },
    {
     "fallback_query": "유즈하 리코 밤을 달리다 cover",
@@ -81,7 +80,7 @@
    },
    {
     "query": "나나 후야 오츠카레 서머",
-    "searched_time": 1797062930,
+    "searched_time": 1797120539,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -146,7 +145,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797005437,
+    "searched_time": 1797120583,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -155,16 +154,11 @@
     "video_id": "bRa_zAaaCCE"
    },
    {
-    "query": "유즈하 리코 밤을 달리다",
-    "searched_time": 1796515850,
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
     "query": "히나 별빛걸음",
     "searched_time": 1796717498,
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1797091839
+  "searched_time": 1797120644
  }
 }
