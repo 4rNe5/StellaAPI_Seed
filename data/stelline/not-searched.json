@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-13T12:08:53.774Z",
+ "fetchedAt": "2026-12-13T20:14:58.658Z",
  "data": {
   "all_songs": [
    {
@@ -80,7 +80,7 @@
    },
    {
     "query": "나나 후야 오츠카레 서머",
-    "searched_time": 1797120539,
+    "searched_time": 1797178136,
     "video_id": "Zetk77I6_s8"
    },
    {
@@ -145,7 +145,7 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797120583,
+    "searched_time": 1797178184,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -159,6 +159,6 @@
     "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1797149441
+  "searched_time": 1797178244
  }
 }
