@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-15T04:08:47.573Z",
+ "fetchedAt": "2026-12-15T12:09:03.302Z",
  "data": {
   "all_songs": [
    {
@@ -26,11 +26,6 @@
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
     "video_id": "icR-Tg7YZwY"
-   },
-   {
-    "fallback_query": "유즈하 리코 밤을 달리다 cover",
-    "query": "유즈하 리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
    }
   ],
   "recent": [
@@ -86,17 +81,12 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797264571,
+    "searched_time": 1797322210,
     "video_id": "WnCMBCpENio"
    },
    {
-    "query": "시부키 tomato time",
-    "searched_time": 1796717447,
-    "video_id": "O6q5n_-uq90"
-   },
-   {
     "query": "시부키 모시모시",
-    "searched_time": 1797264598,
+    "searched_time": 1797322236,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -108,13 +98,8 @@
     "query": "유니 오네가이달링",
     "searched_time": 1796746288,
     "video_id": "bRa_zAaaCCE"
-   },
-   {
-    "query": "히나 별빛걸음",
-    "searched_time": 1796717498,
-    "video_id": "P59bE-v1Txo"
    }
   ],
-  "searched_time": 1797293458
+  "searched_time": 1797322256
  }
 }
