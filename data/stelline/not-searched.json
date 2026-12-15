@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-15T14:28:04.179Z",
+ "fetchedAt": "2026-12-15T20:14:45.701Z",
  "data": {
   "all_songs": [
+   {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
@@ -17,11 +21,6 @@
    }
   ],
   "cover_matches": [
-   {
-    "fallback_query": "리제 바니걸 cover",
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
-   },
    {
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
@@ -56,7 +55,7 @@
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1796890297,
+    "searched_time": 1797351069,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -70,16 +69,6 @@
     "video_id": "lBtlpVXmbYY"
    },
    {
-    "query": "마시로 구르는 바위 네게 아침이 내린다",
-    "searched_time": 1796746263,
-    "video_id": "SiBzI2htX2o"
-   },
-   {
-    "query": "메리 도쿄테디베어",
-    "searched_time": 1796746064,
-    "video_id": "rKQptWhAvO0"
-   },
-   {
     "query": "스텔라이브 twinkle",
     "searched_time": 1797322210,
     "video_id": "WnCMBCpENio"
@@ -91,15 +80,10 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797293438,
+    "searched_time": 1797351044,
     "video_id": "SIBtVNjRois"
-   },
-   {
-    "query": "유니 오네가이달링",
-    "searched_time": 1796746288,
-    "video_id": "bRa_zAaaCCE"
    }
   ],
-  "searched_time": 1797322256
+  "searched_time": 1797351069
  }
 }
