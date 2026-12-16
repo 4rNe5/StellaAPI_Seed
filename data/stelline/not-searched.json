@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-16T04:08:36.442Z",
+ "fetchedAt": "2026-12-16T08:50:44.659Z",
  "data": {
   "all_songs": [
    {
@@ -45,7 +45,7 @@
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1797351069,
+    "searched_time": 1797408668,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -65,10 +65,10 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797351044,
+    "searched_time": 1797408641,
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797379876
+  "searched_time": 1797408668
  }
 }
