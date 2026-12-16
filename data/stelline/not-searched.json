@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-16T12:08:40.079Z",
+ "fetchedAt": "2026-12-16T20:14:56.419Z",
  "data": {
   "all_songs": [
    {
@@ -29,19 +29,9 @@
   ],
   "recent": [
    {
-    "query": "나나 drivers license",
-    "searched_time": 1796832499,
-    "video_id": "SUJm8SX87DY"
-   },
-   {
     "query": "나나 후야 오츠카레 서머",
     "searched_time": 1797235735,
     "video_id": "Zetk77I6_s8"
-   },
-   {
-    "query": "리제 괴수의꽃노래",
-    "searched_time": 1796832686,
-    "video_id": "yCVZq40vqLk"
    },
    {
     "query": "리제 바니걸",
@@ -49,18 +39,13 @@
     "video_id": "SIBtVNjRois"
    },
    {
-    "query": "리제 프로포즈",
-    "searched_time": 1796832620,
-    "video_id": "icR-Tg7YZwY"
-   },
-   {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797379820,
+    "searched_time": 1797437414,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797379847,
+    "searched_time": 1797437441,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -69,6 +54,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797408668
+  "searched_time": 1797437461
  }
 }
