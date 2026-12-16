@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-15T20:14:45.701Z",
+ "fetchedAt": "2026-12-16T04:08:36.442Z",
  "data": {
   "all_songs": [
    {
@@ -29,19 +29,9 @@
   ],
   "recent": [
    {
-    "query": "나나 deja vu",
-    "searched_time": 1796774888,
-    "video_id": "KmH0RhhenzE"
-   },
-   {
     "query": "나나 drivers license",
     "searched_time": 1796832499,
     "video_id": "SUJm8SX87DY"
-   },
-   {
-    "query": "나나 논블레스오브리주",
-    "searched_time": 1796774912,
-    "video_id": "YXIz7U42pgk"
    },
    {
     "query": "나나 후야 오츠카레 서머",
@@ -64,18 +54,13 @@
     "video_id": "icR-Tg7YZwY"
    },
    {
-    "query": "리코 밤을 달리다",
-    "searched_time": 1796775091,
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797322210,
+    "searched_time": 1797379820,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797322236,
+    "searched_time": 1797379847,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -84,6 +69,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797351069
+  "searched_time": 1797379876
  }
 }
