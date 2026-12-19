@@ -1,8 +1,16 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-18T22:28:23.699Z",
+ "fetchedAt": "2026-12-19T04:09:11.683Z",
  "data": {
   "all_songs": [
+   {
+    "query": "나나 후야 오츠카레 서머",
+    "video_id": "Zetk77I6_s8"
+   },
+   {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
@@ -18,25 +26,45 @@
   ],
   "cover_matches": [
    {
-    "fallback_query": "리제 바니걸 cover",
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
-   },
-   {
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
     "video_id": "icR-Tg7YZwY"
+   },
+   {
+    "fallback_query": "리코 래빗홀 cover",
+    "query": "리코 래빗홀",
+    "video_id": "y84L-0bz4zo"
+   },
+   {
+    "fallback_query": "마시로 린 메이드지상주의 cover",
+    "query": "마시로 린 메이드지상주의",
+    "video_id": "5uOxZswwBx4"
+   },
+   {
+    "fallback_query": "유즈하 리코 밤을 달리다 cover",
+    "query": "유즈하 리코 밤을 달리다",
+    "video_id": "lBtlpVXmbYY"
+   },
+   {
+    "fallback_query": "토아 제육감 cover",
+    "query": "토아 제육감",
+    "video_id": "MZNKiadMo3U"
+   },
+   {
+    "fallback_query": "히나 리코 소녀레이 cover",
+    "query": "히나 리코 소녀레이",
+    "video_id": "Qngf5HNfl6Q"
    }
   ],
   "recent": [
    {
     "query": "나나 후야 오츠카레 서머",
-    "searched_time": 1797235735,
+    "searched_time": 1797638997,
     "video_id": "Zetk77I6_s8"
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1797408668,
+    "searched_time": 1797638971,
     "video_id": "SIBtVNjRois"
    },
    {
@@ -51,10 +79,10 @@
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797581431,
+    "searched_time": 1797638943,
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797610249
+  "searched_time": 1797639058
  }
 }
