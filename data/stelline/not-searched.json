@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-19T04:09:11.683Z",
+ "fetchedAt": "2026-12-19T12:09:08.949Z",
  "data": {
   "all_songs": [
    {
@@ -36,6 +36,11 @@
     "video_id": "y84L-0bz4zo"
    },
    {
+    "fallback_query": "리코 마시로 악마가아닌걸 cover",
+    "query": "리코 마시로 악마가아닌걸",
+    "video_id": "xKA5wKYMFhM"
+   },
+   {
     "fallback_query": "마시로 린 메이드지상주의 cover",
     "query": "마시로 린 메이드지상주의",
     "video_id": "5uOxZswwBx4"
@@ -54,6 +59,11 @@
     "fallback_query": "히나 리코 소녀레이 cover",
     "query": "히나 리코 소녀레이",
     "video_id": "Qngf5HNfl6Q"
+   },
+   {
+    "fallback_query": "히나 하루카 cover",
+    "query": "히나 하루카",
+    "video_id": "9hLbsRU2neM"
    }
   ],
   "recent": [
@@ -69,12 +79,12 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797610204,
+    "searched_time": 1797667792,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797610229,
+    "searched_time": 1797667816,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -83,6 +93,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797639058
+  "searched_time": 1797667865
  }
 }
