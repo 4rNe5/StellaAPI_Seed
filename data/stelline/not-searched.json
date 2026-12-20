@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-19T21:44:10.239Z",
+ "fetchedAt": "2026-12-20T04:09:00.878Z",
  "data": {
   "all_songs": [
    {
@@ -21,6 +21,11 @@
    }
   ],
   "cover_matches": [
+   {
+    "fallback_query": "리제 바니걸 cover",
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
@@ -75,12 +80,12 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797667792,
+    "searched_time": 1797725357,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797667816,
+    "searched_time": 1797725385,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -89,6 +94,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797696628
+  "searched_time": 1797725452
  }
 }
