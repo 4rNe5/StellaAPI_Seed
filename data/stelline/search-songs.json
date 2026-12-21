@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-20T21:57:23.403Z",
+ "fetchedAt": "2026-12-21T04:08:46.091Z",
  "data": [
   {
    "checked_at": 1796025620,
@@ -24,14 +24,14 @@
    "video_id": "H4T4ihraPic"
   },
   {
-   "checked_at": 1797782790,
+   "checked_at": 1797811626,
    "fallback_query": null,
    "query": "나나 deja vu",
    "state": "visible",
    "video_id": "KmH0RhhenzE"
   },
   {
-   "checked_at": 1797782871,
+   "checked_at": 1797811707,
    "fallback_query": null,
    "query": "나나 drivers license",
    "state": "visible",
@@ -94,7 +94,7 @@
    "video_id": "KJzmhOkm4-E"
   },
   {
-   "checked_at": 1797782830,
+   "checked_at": 1797811666,
    "fallback_query": null,
    "query": "나나 논블레스오브리주",
    "state": "visible",
@@ -220,14 +220,14 @@
    "video_id": "td73oLSQug0"
   },
   {
-   "checked_at": 1797754183,
+   "checked_at": 1797811780,
    "fallback_query": null,
    "query": "나나 후야 오츠카레 서머",
    "state": "blocked",
    "video_id": "Zetk77I6_s8"
   },
   {
-   "checked_at": 1797782729,
+   "checked_at": 1797811565,
    "fallback_query": null,
    "query": "나나 희극",
    "state": "visible",
@@ -304,7 +304,7 @@
    "video_id": "naWmFCbwi3M"
   },
   {
-   "checked_at": 1797754086,
+   "checked_at": 1797811322,
    "fallback_query": null,
    "query": "리제 괴수의꽃노래",
    "state": "visible",
@@ -402,7 +402,7 @@
    "video_id": "SIBtVNjRois"
   },
   {
-   "checked_at": 1797782769,
+   "checked_at": 1797811606,
    "fallback_query": null,
    "query": "리제 발묘",
    "state": "visible",
@@ -542,7 +542,7 @@
    "video_id": "cu9oCSWGFIM"
   },
   {
-   "checked_at": 1795478461,
+   "checked_at": 1797811241,
    "fallback_query": null,
    "query": "리코 경화수월",
    "state": "visible",
@@ -871,7 +871,7 @@
    "video_id": "ItUC9TPcb08"
   },
   {
-   "checked_at": 1797782749,
+   "checked_at": 1797811585,
    "fallback_query": null,
    "query": "린 toxic till the end",
    "state": "visible",
@@ -1109,7 +1109,7 @@
    "video_id": "m5XU_4r1yV0"
   },
   {
-   "checked_at": 1797782810,
+   "checked_at": 1797811646,
    "fallback_query": null,
    "query": "마시로 구르는 바위 네게 아침이 내린다",
    "state": "visible",
@@ -1130,7 +1130,7 @@
    "video_id": "7gYDCoiV7cc"
   },
   {
-   "checked_at": 1797754203,
+   "checked_at": 1797811800,
    "fallback_query": "마시로 린 메이드지상주의 cover",
    "query": "마시로 린 메이드지상주의",
    "state": "cover_only",
@@ -1214,7 +1214,7 @@
    "video_id": "Y3McmrSFy1E"
   },
   {
-   "checked_at": 1797754066,
+   "checked_at": 1797811301,
    "fallback_query": null,
    "query": "메리 도쿄테디베어",
    "state": "visible",
@@ -1375,7 +1375,7 @@
    "video_id": "6cv-HiNVgqA"
   },
   {
-   "checked_at": 1797782502,
+   "checked_at": 1797811525,
    "fallback_query": null,
    "query": "시부키 tomato time",
    "state": "visible",
@@ -1389,7 +1389,7 @@
    "video_id": "QbSMSvVMHqU"
   },
   {
-   "checked_at": 1797782850,
+   "checked_at": 1797811686,
    "fallback_query": null,
    "query": "시부키 나나 울려퍼져라",
    "state": "visible",
@@ -1410,7 +1410,7 @@
    "video_id": "KtZi0BN6lwg"
   },
   {
-   "checked_at": 1795507220,
+   "checked_at": 1797811281,
    "fallback_query": null,
    "query": "시부키 눈싸움",
    "state": "visible",
@@ -1522,7 +1522,7 @@
    "video_id": "3Xf1Wt7Z-RY"
   },
   {
-   "checked_at": 1797754155,
+   "checked_at": 1797811754,
    "fallback_query": null,
    "query": "아카네 리제 바니걸",
    "state": "blocked",
@@ -1655,7 +1655,7 @@
    "video_id": "_iNHQuaKuig"
   },
   {
-   "checked_at": 1797754106,
+   "checked_at": 1797811342,
    "fallback_query": null,
    "query": "유니 오네가이달링",
    "state": "visible",
@@ -1711,7 +1711,7 @@
    "video_id": "CbuiRlGeA-g"
   },
   {
-   "checked_at": 1797754127,
+   "checked_at": 1797811727,
    "fallback_query": "유즈하 리코 밤을 달리다 cover",
    "query": "유즈하 리코 밤을 달리다",
    "state": "cover_only",
@@ -1851,7 +1851,7 @@
    "video_id": "nYgMMdYDGak"
   },
   {
-   "checked_at": 1795478481,
+   "checked_at": 1797811261,
    "fallback_query": null,
    "query": "칸나 좋아하니까",
    "state": "visible",
@@ -1956,7 +1956,7 @@
    "video_id": "Y52kljOrCsc"
   },
   {
-   "checked_at": 1795478441,
+   "checked_at": 1797811221,
    "fallback_query": null,
    "query": "타비 그여름의어느날은",
    "state": "visible",
@@ -2068,7 +2068,7 @@
    "video_id": "QuPmTX-GcAU"
   },
   {
-   "checked_at": 1797754224,
+   "checked_at": 1797811821,
    "fallback_query": "토아 제육감 cover",
    "query": "토아 제육감",
    "state": "cover_only",
@@ -2257,7 +2257,7 @@
    "video_id": "UcFBb927-kU"
   },
   {
-   "checked_at": 1797754244,
+   "checked_at": 1797811841,
    "fallback_query": "히나 리코 소녀레이 cover",
    "query": "히나 리코 소녀레이",
    "state": "cover_only",
@@ -2313,7 +2313,7 @@
    "video_id": "NAu_CVmP-bw"
   },
   {
-   "checked_at": 1797782708,
+   "checked_at": 1797811545,
    "fallback_query": null,
    "query": "히나 별빛걸음",
    "state": "visible",
