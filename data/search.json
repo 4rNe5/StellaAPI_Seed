@@ -11241,10 +11241,10 @@
   "fallbackQuery": "칸나 Cookie cover",
   "fallbackRank": null,
   "status": "hidden",
-  "resultCount": 17,
+  "resultCount": 16,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:07.431Z",
+  "checkedAt": "2026-12-22T04:08:01.728Z",
   "history": [
    [
     "2026-11-01T15:08:07.853Z",
@@ -12118,6 +12118,12 @@
    ],
    [
     "2026-12-21T20:08:07.431Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:01.728Z",
     null,
     null,
     "KR"
@@ -14083,7 +14089,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:05.962Z",
+  "checkedAt": "2026-12-22T04:08:13.771Z",
   "history": [
    [
     "2026-11-02T14:37:00.889Z",
@@ -14510,6 +14516,12 @@
     1,
     null,
     "KR"
+   ],
+   [
+    "2026-12-22T04:08:13.771Z",
+    1,
+    null,
+    "KR"
    ]
   ]
  },
@@ -14522,7 +14534,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:47.021Z",
+  "checkedAt": "2026-12-22T04:07:42.529Z",
   "history": [
    [
     "2026-11-02T14:37:28.455Z",
@@ -15393,6 +15405,12 @@
     2,
     null,
     "KR"
+   ],
+   [
+    "2026-12-22T04:07:42.529Z",
+    2,
+    null,
+    "KR"
    ]
   ]
  },
@@ -15405,7 +15423,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:49.308Z",
+  "checkedAt": "2026-12-22T04:07:45.444Z",
   "history": [
    [
     "2026-11-01T15:06:00.871Z",
@@ -16291,6 +16309,12 @@
    ],
    [
     "2026-12-21T20:07:49.308Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:45.444Z",
     2,
     null,
     "KR"
@@ -17268,14 +17292,14 @@
  },
  "1838": {
   "query": "유니 내꺼 하는 법",
-  "rank": 12,
+  "rank": 9,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:58.783Z",
+  "checkedAt": "2026-12-22T04:07:53.508Z",
   "history": [
    [
     "2026-11-01T15:06:15.585Z",
@@ -18210,6 +18234,12 @@
    [
     "2026-12-21T20:07:58.783Z",
     12,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:53.508Z",
+    9,
     null,
     "KR"
    ]
@@ -23474,10 +23504,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 19,
+  "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:14.405Z",
+  "checkedAt": "2026-12-22T04:08:16.680Z",
   "history": [
    [
     "2026-11-01T15:04:41.039Z",
@@ -23913,6 +23943,12 @@
    ],
    [
     "2026-12-21T04:08:14.405Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:16.680Z",
     1,
     null,
     "KR"
@@ -27509,7 +27545,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:49.989Z",
+  "checkedAt": "2026-12-22T04:07:45.764Z",
   "history": [
    [
     "2026-11-02T14:36:22.542Z",
@@ -28377,6 +28413,12 @@
    ],
    [
     "2026-12-21T20:07:49.989Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:45.764Z",
     2,
     null,
     "KR"
@@ -32887,14 +32929,14 @@
  },
  "3270": {
   "query": "리제 밀월",
-  "rank": 16,
+  "rank": 1,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 19,
+  "resultCount": 11,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:11:37.758Z",
+  "checkedAt": "2026-12-22T04:08:10.393Z",
   "history": [
    [
     "2026-11-02T14:36:17.377Z",
@@ -33199,6 +33241,12 @@
    [
     "2026-12-21T20:11:37.758Z",
     16,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:10.393Z",
+    1,
     null,
     "KR"
    ]
@@ -36120,7 +36168,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:12.494Z",
+  "checkedAt": "2026-12-22T04:08:07.738Z",
   "history": [
    [
     "2026-11-01T15:02:53.696Z",
@@ -36982,6 +37030,12 @@
    ],
    [
     "2026-12-21T20:08:12.494Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:07.738Z",
     1,
     null,
     "KR"
@@ -37966,7 +38020,7 @@
   "resultCount": 18,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:56.729Z",
+  "checkedAt": "2026-12-22T04:07:52.950Z",
   "history": [
    [
     "2026-11-02T14:35:38.033Z",
@@ -38528,6 +38582,12 @@
    ],
    [
     "2026-12-21T20:07:56.729Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:52.950Z",
     2,
     null,
     "KR"
@@ -46743,10 +46803,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 12,
+  "resultCount": 9,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:00.132Z",
+  "checkedAt": "2026-12-22T04:07:56.087Z",
   "history": [
    [
     "2026-11-01T15:09:00.912Z",
@@ -47638,6 +47698,12 @@
    ],
    [
     "2026-12-21T20:08:00.132Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:56.087Z",
     1,
     null,
     "KR"
@@ -51565,7 +51631,7 @@
   "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:18.145Z",
+  "checkedAt": "2026-12-22T04:08:19.969Z",
   "history": [
    [
     "2026-11-02T14:36:30.499Z",
@@ -51887,6 +51953,12 @@
    ],
    [
     "2026-12-21T04:08:18.145Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:19.969Z",
     1,
     null,
     "KR"
@@ -56777,7 +56849,7 @@
   "resultCount": 15,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:01.866Z",
+  "checkedAt": "2026-12-22T04:07:56.607Z",
   "history": [
    [
     "2026-11-02T14:37:47.123Z",
@@ -57243,6 +57315,12 @@
    ],
    [
     "2026-12-21T20:08:01.866Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:56.607Z",
     2,
     null,
     "KR"
@@ -59181,10 +59259,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 15,
+  "resultCount": 12,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:11.979Z",
+  "checkedAt": "2026-12-22T04:08:13.754Z",
   "history": [
    [
     "2026-11-02T14:35:23.316Z",
@@ -59554,6 +59632,12 @@
    ],
    [
     "2026-12-21T04:08:11.979Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:13.754Z",
     1,
     null,
     "KR"
@@ -62130,10 +62214,10 @@
   "fallbackQuery": "리제 샨티 cover",
   "fallbackRank": 1,
   "status": "cover_only",
-  "resultCount": 19,
+  "resultCount": 20,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:18.159Z",
+  "checkedAt": "2026-12-22T04:08:10.856Z",
   "history": [
    [
     "2026-11-02T14:34:47.012Z",
@@ -62449,6 +62533,12 @@
    ],
    [
     "2026-12-21T20:08:18.159Z",
+    null,
+    1,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:10.856Z",
     null,
     1,
     "KR"
@@ -65356,10 +65446,10 @@
   "fallbackQuery": "리제 프로포즈 cover",
   "fallbackRank": 1,
   "status": "cover_only",
-  "resultCount": 15,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:53.719Z",
+  "checkedAt": "2026-12-22T04:07:50.291Z",
   "history": [
    [
     "2026-11-01T15:08:23.076Z",
@@ -66248,6 +66338,12 @@
     null,
     1,
     "KR"
+   ],
+   [
+    "2026-12-22T04:07:50.291Z",
+    null,
+    1,
+    "KR"
    ]
   ]
  },
@@ -66898,7 +66994,7 @@
   "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:10.137Z",
+  "checkedAt": "2026-12-22T04:08:05.788Z",
   "history": [
    [
     "2026-11-02T14:38:04.027Z",
@@ -67802,6 +67898,12 @@
    ],
    [
     "2026-12-21T20:08:10.137Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:05.788Z",
     null,
     null,
     "KR"
@@ -76697,14 +76799,14 @@
  },
  "9586": {
   "query": "히나 멜트",
-  "rank": 1,
+  "rank": 2,
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 17,
+  "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:46.796Z",
+  "checkedAt": "2026-12-22T04:07:42.261Z",
   "history": [
    [
     "2026-11-02T14:34:04.978Z",
@@ -77573,6 +77675,12 @@
    [
     "2026-12-21T20:07:46.796Z",
     1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:42.261Z",
+    2,
     null,
     "KR"
    ]
@@ -80381,10 +80489,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 12,
+  "resultCount": 7,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:14.713Z",
+  "checkedAt": "2026-12-22T04:08:16.667Z",
   "history": [
    [
     "2026-11-02T14:34:01.392Z",
@@ -80994,6 +81102,12 @@
    ],
    [
     "2026-12-21T04:08:14.713Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:16.667Z",
     1,
     null,
     "KR"
@@ -82613,10 +82727,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 15,
+  "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:10.156Z",
+  "checkedAt": "2026-12-22T04:08:04.121Z",
   "history": [
    [
     "2026-11-01T14:57:47.313Z",
@@ -83478,6 +83592,12 @@
    ],
    [
     "2026-12-21T20:08:10.156Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:04.121Z",
     1,
     null,
     "KR"
@@ -86078,10 +86198,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 16,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:52.437Z",
+  "checkedAt": "2026-12-22T04:07:47.975Z",
   "history": [
    [
     "2026-11-01T14:57:03.841Z",
@@ -86601,6 +86721,12 @@
    ],
    [
     "2026-12-21T20:07:52.437Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:47.975Z",
     2,
     null,
     "KR"
@@ -88551,10 +88677,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 18,
+  "resultCount": 19,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T04:08:17.930Z",
+  "checkedAt": "2026-12-22T04:08:19.629Z",
   "history": [
    [
     "2026-11-02T14:33:46.973Z",
@@ -89338,6 +89464,12 @@
    ],
    [
     "2026-12-21T04:08:17.930Z",
+    1,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:19.629Z",
     1,
     null,
     "KR"
@@ -96568,10 +96700,10 @@
   "fallbackQuery": null,
   "fallbackRank": null,
   "status": "visible",
-  "resultCount": 16,
+  "resultCount": 17,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:07:55.772Z",
+  "checkedAt": "2026-12-22T04:07:51.138Z",
   "history": [
    [
     "2026-11-01T14:55:23.937Z",
@@ -97091,6 +97223,12 @@
    ],
    [
     "2026-12-21T20:07:55.772Z",
+    2,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:07:51.138Z",
     2,
     null,
     "KR"
@@ -103999,7 +104137,7 @@
   "resultCount": 14,
   "noResults": false,
   "source": "KR",
-  "checkedAt": "2026-12-21T20:08:05.126Z",
+  "checkedAt": "2026-12-22T04:08:01.369Z",
   "history": [
    [
     "2026-11-02T14:33:34.615Z",
@@ -104879,6 +105017,12 @@
    ],
    [
     "2026-12-21T20:08:05.126Z",
+    null,
+    null,
+    "KR"
+   ],
+   [
+    "2026-12-22T04:08:01.369Z",
     null,
     null,
     "KR"
