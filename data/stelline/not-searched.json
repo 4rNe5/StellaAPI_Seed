@@ -1,12 +1,8 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-22T04:08:40.183Z",
+ "fetchedAt": "2026-12-22T12:08:59.773Z",
  "data": {
   "all_songs": [
-   {
-    "query": "나나 후야 오츠카레 서머",
-    "video_id": "Zetk77I6_s8"
-   },
    {
     "query": "리제 바니걸",
     "video_id": "SIBtVNjRois"
@@ -34,36 +30,6 @@
     "fallback_query": "리코 래빗홀 cover",
     "query": "리코 래빗홀",
     "video_id": "y84L-0bz4zo"
-   },
-   {
-    "fallback_query": "리코 마시로 악마가아닌걸 cover",
-    "query": "리코 마시로 악마가아닌걸",
-    "video_id": "xKA5wKYMFhM"
-   },
-   {
-    "fallback_query": "마시로 린 메이드지상주의 cover",
-    "query": "마시로 린 메이드지상주의",
-    "video_id": "5uOxZswwBx4"
-   },
-   {
-    "fallback_query": "유즈하 리코 밤을 달리다 cover",
-    "query": "유즈하 리코 밤을 달리다",
-    "video_id": "lBtlpVXmbYY"
-   },
-   {
-    "fallback_query": "토아 제육감 cover",
-    "query": "토아 제육감",
-    "video_id": "MZNKiadMo3U"
-   },
-   {
-    "fallback_query": "히나 리코 소녀레이 cover",
-    "query": "히나 리코 소녀레이",
-    "video_id": "Qngf5HNfl6Q"
-   },
-   {
-    "fallback_query": "히나 하루카 cover",
-    "query": "히나 하루카",
-    "video_id": "9hLbsRU2neM"
    }
   ],
   "recent": [
@@ -79,20 +45,20 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797898155,
+    "searched_time": 1797927074,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797898181,
+    "searched_time": 1797927101,
     "video_id": "zQp6ZZAT6ew"
    },
    {
     "query": "아카네 리제 바니걸",
-    "searched_time": 1797869358,
+    "searched_time": 1797927048,
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797898246
+  "searched_time": 1797927101
  }
 }
