@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-23T04:08:48.918Z",
+ "fetchedAt": "2026-12-23T12:08:57.922Z",
  "data": {
   "all_songs": [
    {
@@ -14,10 +14,6 @@
    {
     "query": "시부키 모시모시",
     "video_id": "zQp6ZZAT6ew"
-   },
-   {
-    "query": "아카네 리제 바니걸",
-    "video_id": "SIBtVNjRois"
    }
   ],
   "cover_matches": [
@@ -35,17 +31,17 @@
    },
    {
     "query": "리제 바니걸",
-    "searched_time": 1797955833,
+    "searched_time": 1798013417,
     "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1797984580,
+    "searched_time": 1798013443,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1797984585,
+    "searched_time": 1798013471,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -54,6 +50,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1797984591
+  "searched_time": 1798013492
  }
 }
