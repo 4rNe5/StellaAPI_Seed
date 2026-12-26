@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-26T04:08:45.438Z",
+ "fetchedAt": "2026-12-26T12:08:47.679Z",
  "data": {
   "all_songs": [
    {
@@ -37,12 +37,12 @@
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1798243823,
+    "searched_time": 1798272636,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1798243849,
+    "searched_time": 1798272662,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -51,6 +51,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1798243869
+  "searched_time": 1798272682
  }
 }
