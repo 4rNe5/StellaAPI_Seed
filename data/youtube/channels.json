@@ -1,43 +1,103 @@
 [
   {
-    "channelId": "UCQ6LlsI7Bbj2yhSqLMI1gGA",
-    "owner": "rang",
-    "title": "코가네 랑 COGANE RANG",
-    "handle": "@coganerang",
-    "subscribers": 113000,
-    "views": 3288602,
-    "videoCount": 9,
-    "uploads": "UUQ6LlsI7Bbj2yhSqLMI1gGA"
-  },
-  {
-    "channelId": "UClcSEuDF_g_6g4snw_nAavw",
-    "owner": "toa",
-    "title": "시즈키 토아 SHIZUKI TOA",
-    "handle": "@shizukitoa",
-    "subscribers": 114000,
-    "views": 4876812,
-    "videoCount": 5,
-    "uploads": "UUlcSEuDF_g_6g4snw_nAavw"
-  },
-  {
     "channelId": "UC7-m6jQLinZQWIbwm9W-1iw",
     "owner": "lize",
     "title": "아카네 리제 AKANE LIZE",
     "handle": "@akanelize",
     "subscribers": 400000,
     "views": 382672248,
-    "videoCount": 686,
+    "videoCount": 687,
     "uploads": "UU7-m6jQLinZQWIbwm9W-1iw"
   },
   {
-    "channelId": "UCYxLMfeX1CbMBll9MsGlzmw",
-    "owner": "shibuki",
-    "title": "텐코 시부키 TENKO SHIBUKI",
-    "handle": "@tenkoshibuki",
-    "subscribers": 253000,
-    "views": 244276654,
-    "videoCount": 706,
-    "uploads": "UUYxLMfeX1CbMBll9MsGlzmw"
+    "channelId": "UC1afpiIuBDcjYlmruAa0HiA",
+    "owner": "hina",
+    "title": "시라유키 히나 SHIRAYUKI HINA",
+    "handle": "@shirayukihina",
+    "subscribers": 339000,
+    "views": 223079980,
+    "videoCount": 682,
+    "uploads": "UU1afpiIuBDcjYlmruAa0HiA"
+  },
+  {
+    "channelId": "UCHAr9pWGS30akL4MQCQT4uQ",
+    "owner": "hiyori",
+    "title": "하나요 히요리 HANAYO HIYORI",
+    "handle": "@hanayohiyori",
+    "subscribers": 117000,
+    "views": 2396998,
+    "videoCount": 4,
+    "uploads": "UUHAr9pWGS30akL4MQCQT4uQ"
+  },
+  {
+    "channelId": "UCcA21_PzN1EhNe7xS4MJGsQ",
+    "owner": "nana",
+    "title": "하나코 나나 HANAKO NANA",
+    "handle": "@hanako_nana",
+    "subscribers": 235000,
+    "views": 210930304,
+    "videoCount": 572,
+    "uploads": "UUcA21_PzN1EhNe7xS4MJGsQ"
+  },
+  {
+    "channelId": "UCAHVQ44O81aehLWfy9O6Elw",
+    "owner": "tabi",
+    "title": "아라하시 타비 ARAHASHI TABI",
+    "handle": "@arahashitabi",
+    "subscribers": 285000,
+    "views": 224525469,
+    "videoCount": 861,
+    "uploads": "UUAHVQ44O81aehLWfy9O6Elw"
+  },
+  {
+    "channelId": "UC2b4WRE5BZ6SIUWBeJU8rwg",
+    "owner": "stellive",
+    "title": "스텔라이브 STELLIVE OFFICIAL",
+    "handle": "@stellive_official",
+    "subscribers": 294000,
+    "views": 133720697,
+    "videoCount": 432,
+    "uploads": "UU2b4WRE5BZ6SIUWBeJU8rwg"
+  },
+  {
+    "channelId": "UCQmcltnre6aG9SkDRYZqFIg",
+    "owner": "rin",
+    "title": "아오쿠모 린 AOKUMO RIN",
+    "handle": "@aokumorin",
+    "subscribers": 315000,
+    "views": 236775569,
+    "videoCount": 502,
+    "uploads": "UUQmcltnre6aG9SkDRYZqFIg"
+  },
+  {
+    "channelId": "UCbiWR9pa5YTRknGPzn0l8Ww",
+    "owner": "stellive",
+    "title": "StelLive - Topic",
+    "handle": null,
+    "subscribers": 10100,
+    "views": 16872296,
+    "videoCount": 0,
+    "uploads": "UUbiWR9pa5YTRknGPzn0l8Ww"
+  },
+  {
+    "channelId": "UC6YnTqZidFg4WUiXpiCtSSQ",
+    "owner": "kanna",
+    "title": "아이리 칸나 Music Official",
+    "handle": "@airikanna",
+    "subscribers": 217000,
+    "views": 178967213,
+    "videoCount": 43,
+    "uploads": "UU6YnTqZidFg4WUiXpiCtSSQ"
+  },
+  {
+    "channelId": "UCj0c1jUr91dTetIQP2pFeLA",
+    "owner": "riko",
+    "title": "유즈하 리코 YUZUHA RIKO",
+    "handle": "@yuzuhariko",
+    "subscribers": 252000,
+    "views": 238210255,
+    "videoCount": 647,
+    "uploads": "UUj0c1jUr91dTetIQP2pFeLA"
   },
   {
     "channelId": "UC0YQnenKBCu5sGb7H61n6HA",
@@ -66,7 +126,7 @@
     "handle": "@ayatsunoyuni",
     "subscribers": 381000,
     "views": 216700121,
-    "videoCount": 785,
+    "videoCount": 786,
     "uploads": "UUlbYIn9LDbbFZ9w2shX3K0g"
   },
   {
@@ -74,8 +134,8 @@
     "owner": "yuni",
     "title": "Ayatsuno Yuni - Topic",
     "handle": null,
-    "subscribers": 6100,
-    "views": 12299992,
+    "subscribers": 6110,
+    "views": 12303472,
     "videoCount": 0,
     "uploads": "UUV4WeySMDmS1CoTypSJoQmg"
   },
@@ -86,97 +146,37 @@
     "handle": "@tokinomarychannel",
     "subscribers": 226000,
     "views": 11103010,
-    "videoCount": 11,
+    "videoCount": 12,
     "uploads": "UUGSt1yNG5l-jpYRLpJ5oNtA"
   },
   {
-    "channelId": "UC2b4WRE5BZ6SIUWBeJU8rwg",
-    "owner": "stellive",
-    "title": "스텔라이브 STELLIVE OFFICIAL",
-    "handle": "@stellive_official",
-    "subscribers": 294000,
-    "views": 133720697,
-    "videoCount": 432,
-    "uploads": "UU2b4WRE5BZ6SIUWBeJU8rwg"
+    "channelId": "UClcSEuDF_g_6g4snw_nAavw",
+    "owner": "toa",
+    "title": "시즈키 토아 SHIZUKI TOA",
+    "handle": "@shizukitoa",
+    "subscribers": 114000,
+    "views": 4876812,
+    "videoCount": 5,
+    "uploads": "UUlcSEuDF_g_6g4snw_nAavw"
   },
   {
-    "channelId": "UCAHVQ44O81aehLWfy9O6Elw",
-    "owner": "tabi",
-    "title": "아라하시 타비 ARAHASHI TABI",
-    "handle": "@arahashitabi",
-    "subscribers": 285000,
-    "views": 224525469,
-    "videoCount": 860,
-    "uploads": "UUAHVQ44O81aehLWfy9O6Elw"
+    "channelId": "UCQ6LlsI7Bbj2yhSqLMI1gGA",
+    "owner": "rang",
+    "title": "코가네 랑 COGANE RANG",
+    "handle": "@coganerang",
+    "subscribers": 113000,
+    "views": 3288602,
+    "videoCount": 9,
+    "uploads": "UUQ6LlsI7Bbj2yhSqLMI1gGA"
   },
   {
-    "channelId": "UCbiWR9pa5YTRknGPzn0l8Ww",
-    "owner": "stellive",
-    "title": "StelLive - Topic",
-    "handle": null,
-    "subscribers": 10100,
-    "views": 16872296,
-    "videoCount": 0,
-    "uploads": "UUbiWR9pa5YTRknGPzn0l8Ww"
-  },
-  {
-    "channelId": "UCQmcltnre6aG9SkDRYZqFIg",
-    "owner": "rin",
-    "title": "아오쿠모 린 AOKUMO RIN",
-    "handle": "@aokumorin",
-    "subscribers": 315000,
-    "views": 236775569,
-    "videoCount": 502,
-    "uploads": "UUQmcltnre6aG9SkDRYZqFIg"
-  },
-  {
-    "channelId": "UCj0c1jUr91dTetIQP2pFeLA",
-    "owner": "riko",
-    "title": "유즈하 리코 YUZUHA RIKO",
-    "handle": "@yuzuhariko",
-    "subscribers": 252000,
-    "views": 238210255,
-    "videoCount": 647,
-    "uploads": "UUj0c1jUr91dTetIQP2pFeLA"
-  },
-  {
-    "channelId": "UC6YnTqZidFg4WUiXpiCtSSQ",
-    "owner": "kanna",
-    "title": "아이리 칸나 Music Official",
-    "handle": "@airikanna",
-    "subscribers": 217000,
-    "views": 178967213,
-    "videoCount": 43,
-    "uploads": "UU6YnTqZidFg4WUiXpiCtSSQ"
-  },
-  {
-    "channelId": "UC1afpiIuBDcjYlmruAa0HiA",
-    "owner": "hina",
-    "title": "시라유키 히나 SHIRAYUKI HINA",
-    "handle": "@shirayukihina",
-    "subscribers": 339000,
-    "views": 223079980,
-    "videoCount": 681,
-    "uploads": "UU1afpiIuBDcjYlmruAa0HiA"
-  },
-  {
-    "channelId": "UCHAr9pWGS30akL4MQCQT4uQ",
-    "owner": "hiyori",
-    "title": "하나요 히요리 HANAYO HIYORI",
-    "handle": "@hanayohiyori",
-    "subscribers": 117000,
-    "views": 2396998,
-    "videoCount": 3,
-    "uploads": "UUHAr9pWGS30akL4MQCQT4uQ"
-  },
-  {
-    "channelId": "UCcA21_PzN1EhNe7xS4MJGsQ",
-    "owner": "nana",
-    "title": "하나코 나나 HANAKO NANA",
-    "handle": "@hanako_nana",
-    "subscribers": 235000,
-    "views": 210930304,
-    "videoCount": 572,
-    "uploads": "UUcA21_PzN1EhNe7xS4MJGsQ"
+    "channelId": "UCYxLMfeX1CbMBll9MsGlzmw",
+    "owner": "shibuki",
+    "title": "텐코 시부키 TENKO SHIBUKI",
+    "handle": "@tenkoshibuki",
+    "subscribers": 253000,
+    "views": 244276654,
+    "videoCount": 707,
+    "uploads": "UUYxLMfeX1CbMBll9MsGlzmw"
   }
 ]
