@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-28T12:09:13.632Z",
+ "fetchedAt": "2026-12-28T20:15:06.505Z",
  "data": {
   "all_songs": [
+   {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "query": "스텔라이브 twinkle",
     "video_id": "WnCMBCpENio"
@@ -14,11 +18,6 @@
   ],
   "cover_matches": [
    {
-    "fallback_query": "리제 바니걸 cover",
-    "query": "리제 바니걸",
-    "video_id": "SIBtVNjRois"
-   },
-   {
     "fallback_query": "리제 프로포즈 cover",
     "query": "리제 프로포즈",
     "video_id": "icR-Tg7YZwY"
@@ -26,23 +25,18 @@
   ],
   "recent": [
    {
-    "query": "나나 후야 오츠카레 서머",
-    "searched_time": 1797869384,
-    "video_id": "Zetk77I6_s8"
-   },
-   {
     "query": "리제 바니걸",
-    "searched_time": 1798042210,
+    "searched_time": 1798474223,
     "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1798445446,
+    "searched_time": 1798474247,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1798445472,
+    "searched_time": 1798474271,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -51,6 +45,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1798445492
+  "searched_time": 1798474291
  }
 }
