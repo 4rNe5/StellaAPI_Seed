@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-29T04:08:42.766Z",
+ "fetchedAt": "2026-12-29T12:08:56.776Z",
  "data": [
   {
    "checked_at": 1798156881,
@@ -220,7 +220,7 @@
    "video_id": "td73oLSQug0"
   },
   {
-   "checked_at": 1798502586,
+   "checked_at": 1798531389,
    "fallback_query": null,
    "query": "나나 후야 오츠카레 서머",
    "state": "visible",
@@ -395,7 +395,7 @@
    "video_id": "7zsY6Ex9dMI"
   },
   {
-   "checked_at": 1798503014,
+   "checked_at": 1798531816,
    "fallback_query": null,
    "query": "리제 바니걸",
    "state": "blocked",
@@ -451,7 +451,7 @@
    "video_id": "FzefgoF26Ac"
   },
   {
-   "checked_at": 1797177620,
+   "checked_at": 1798531648,
    "fallback_query": null,
    "query": "리제 야라라라",
    "state": "visible",
@@ -514,7 +514,7 @@
    "video_id": "pKPPV1RMk-c"
   },
   {
-   "checked_at": 1798503090,
+   "checked_at": 1798531892,
    "fallback_query": "리제 프로포즈 cover",
    "query": "리제 프로포즈",
    "state": "cover_only",
@@ -577,7 +577,7 @@
    "video_id": "yuxa6o1_scc"
   },
   {
-   "checked_at": 1798502535,
+   "checked_at": 1798531333,
    "fallback_query": null,
    "query": "리코 래빗홀",
    "state": "visible",
@@ -591,7 +591,7 @@
    "video_id": "7CQuc6Jf4UE"
   },
   {
-   "checked_at": 1798502718,
+   "checked_at": 1798531520,
    "fallback_query": null,
    "query": "리코 마시로 악마가아닌걸",
    "state": "visible",
@@ -1137,7 +1137,7 @@
    "video_id": "7gYDCoiV7cc"
   },
   {
-   "checked_at": 1798502610,
+   "checked_at": 1798531414,
    "fallback_query": null,
    "query": "마시로 린 메이드지상주의",
    "state": "visible",
@@ -1319,7 +1319,7 @@
    "video_id": "5kTp7SQCR_Y"
   },
   {
-   "checked_at": 1798503043,
+   "checked_at": 1798531843,
    "fallback_query": null,
    "query": "스텔라이브 twinkle",
    "state": "blocked",
@@ -1487,7 +1487,7 @@
    "video_id": "30dd8K_i-38"
   },
   {
-   "checked_at": 1798503070,
+   "checked_at": 1798531871,
    "fallback_query": null,
    "query": "시부키 모시모시",
    "state": "blocked",
@@ -1550,7 +1550,7 @@
    "video_id": "3Xf1Wt7Z-RY"
   },
   {
-   "checked_at": 1798502509,
+   "checked_at": 1798531308,
    "fallback_query": null,
    "query": "아카네 리제 바니걸",
    "state": "visible",
@@ -1739,7 +1739,7 @@
    "video_id": "CbuiRlGeA-g"
   },
   {
-   "checked_at": 1798502560,
+   "checked_at": 1798531361,
    "fallback_query": null,
    "query": "유즈하 리코 밤을 달리다",
    "state": "visible",
@@ -2096,7 +2096,7 @@
    "video_id": "QuPmTX-GcAU"
   },
   {
-   "checked_at": 1798502636,
+   "checked_at": 1798531440,
    "fallback_query": null,
    "query": "토아 제육감",
    "state": "visible",
@@ -2208,14 +2208,14 @@
    "video_id": "bdapY46xR7A"
   },
   {
-   "checked_at": 1797148821,
+   "checked_at": 1798531220,
    "fallback_query": null,
    "query": "히나 깜빡임",
    "state": "visible",
    "video_id": "9kvoxFiYmWU"
   },
   {
-   "checked_at": 1797148841,
+   "checked_at": 1798531241,
    "fallback_query": null,
    "query": "히나 꿈의신호",
    "state": "visible",
@@ -2229,7 +2229,7 @@
    "video_id": "yitS4QCqCdU"
   },
   {
-   "checked_at": 1797148861,
+   "checked_at": 1798531261,
    "fallback_query": null,
    "query": "히나 나나 summertime",
    "state": "visible",
@@ -2243,7 +2243,7 @@
    "video_id": "gBWIv6NvLcU"
   },
   {
-   "checked_at": 1797148882,
+   "checked_at": 1798531281,
    "fallback_query": null,
    "query": "히나 내일또보자",
    "state": "visible",
@@ -2264,7 +2264,7 @@
    "video_id": "u1UbWeVxhpY"
   },
   {
-   "checked_at": 1797177641,
+   "checked_at": 1798531669,
    "fallback_query": null,
    "query": "히나 라푼젤",
    "state": "visible",
@@ -2278,14 +2278,14 @@
    "video_id": "fAgAE9JmnOs"
   },
   {
-   "checked_at": 1797177661,
+   "checked_at": 1798531689,
    "fallback_query": null,
    "query": "히나 리제 ray",
    "state": "visible",
    "video_id": "UcFBb927-kU"
   },
   {
-   "checked_at": 1798502664,
+   "checked_at": 1798531466,
    "fallback_query": null,
    "query": "히나 리코 소녀레이",
    "state": "visible",
@@ -2320,21 +2320,21 @@
    "video_id": "uTj88854gZ0"
   },
   {
-   "checked_at": 1797177681,
+   "checked_at": 1798531709,
    "fallback_query": null,
    "query": "히나 만찬가",
    "state": "visible",
    "video_id": "L1haw5kPB7Q"
   },
   {
-   "checked_at": 1797206423,
+   "checked_at": 1798531730,
    "fallback_query": null,
    "query": "히나 멜트",
    "state": "visible",
    "video_id": "WykYeuqGxh8"
   },
   {
-   "checked_at": 1797206444,
+   "checked_at": 1798531750,
    "fallback_query": null,
    "query": "히나 바다의유령",
    "state": "visible",
@@ -2355,14 +2355,14 @@
    "video_id": "Tmjy9uLbMFc"
   },
   {
-   "checked_at": 1797206464,
+   "checked_at": 1798531770,
    "fallback_query": null,
    "query": "히나 불꽃",
    "state": "visible",
    "video_id": "vW2U2ZheON4"
   },
   {
-   "checked_at": 1797206484,
+   "checked_at": 1798531791,
    "fallback_query": null,
    "query": "히나 사랑해줘",
    "state": "visible",
@@ -2425,7 +2425,7 @@
    "video_id": "rQaluJS-Tc0"
   },
   {
-   "checked_at": 1798502690,
+   "checked_at": 1798531491,
    "fallback_query": null,
    "query": "히나 하루카",
    "state": "visible",
