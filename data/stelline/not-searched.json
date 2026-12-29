@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2026-12-28T20:15:06.505Z",
+ "fetchedAt": "2026-12-29T02:05:54.137Z",
  "data": {
   "all_songs": [
    {
@@ -26,17 +26,17 @@
   "recent": [
    {
     "query": "리제 바니걸",
-    "searched_time": 1798474223,
+    "searched_time": 1798503014,
     "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1798474247,
+    "searched_time": 1798503043,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1798474271,
+    "searched_time": 1798503070,
     "video_id": "zQp6ZZAT6ew"
    },
    {
@@ -45,6 +45,6 @@
     "video_id": "SIBtVNjRois"
    }
   ],
-  "searched_time": 1798474291
+  "searched_time": 1798503090
  }
 }
