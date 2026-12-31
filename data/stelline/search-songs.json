@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/songs",
- "fetchedAt": "2026-12-31T00:08:23.697Z",
+ "fetchedAt": "2026-12-31T04:08:59.670Z",
  "data": [
   {
    "checked_at": 1798156881,
@@ -171,7 +171,7 @@
    "video_id": "8vQfO5tT85k"
   },
   {
-   "checked_at": 1797638420,
+   "checked_at": 1798675725,
    "fallback_query": null,
    "query": "나나 인앤양",
    "state": "visible",
@@ -395,7 +395,7 @@
    "video_id": "7zsY6Ex9dMI"
   },
   {
-   "checked_at": 1798647013,
+   "checked_at": 1798675820,
    "fallback_query": null,
    "query": "리제 바니걸",
    "state": "blocked",
@@ -444,7 +444,7 @@
    "video_id": "t6EzltrzGNo"
   },
   {
-   "checked_at": 1797638481,
+   "checked_at": 1798675792,
    "fallback_query": null,
    "query": "리제 심월과달의노래",
    "state": "visible",
@@ -514,7 +514,7 @@
    "video_id": "pKPPV1RMk-c"
   },
   {
-   "checked_at": 1798647088,
+   "checked_at": 1798675893,
    "fallback_query": "리제 프로포즈 cover",
    "query": "리제 프로포즈",
    "state": "cover_only",
@@ -654,7 +654,7 @@
    "video_id": "nknH0KshgpY"
   },
   {
-   "checked_at": 1797609681,
+   "checked_at": 1798675705,
    "fallback_query": null,
    "query": "리코 숨바꼭질",
    "state": "visible",
@@ -906,7 +906,7 @@
    "video_id": "wfZANe71KcM"
   },
   {
-   "checked_at": 1797638441,
+   "checked_at": 1798675745,
    "fallback_query": null,
    "query": "린 나나 불꽃",
    "state": "visible",
@@ -1319,7 +1319,7 @@
    "video_id": "5kTp7SQCR_Y"
   },
   {
-   "checked_at": 1798647039,
+   "checked_at": 1798675848,
    "fallback_query": null,
    "query": "스텔라이브 twinkle",
    "state": "blocked",
@@ -1487,7 +1487,7 @@
    "video_id": "30dd8K_i-38"
   },
   {
-   "checked_at": 1798647068,
+   "checked_at": 1798675873,
    "fallback_query": null,
    "query": "시부키 모시모시",
    "state": "blocked",
@@ -1515,7 +1515,7 @@
    "video_id": "9KFsI34I1bs"
   },
   {
-   "checked_at": 1797638461,
+   "checked_at": 1798675772,
    "fallback_query": null,
    "query": "시부키 여우비",
    "state": "visible",
