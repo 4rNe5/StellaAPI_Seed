@@ -1,8 +1,12 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2027-01-02T04:08:36.220Z",
+ "fetchedAt": "2027-01-02T12:08:51.050Z",
  "data": {
   "all_songs": [
+   {
+    "query": "리제 바니걸",
+    "video_id": "SIBtVNjRois"
+   },
    {
     "query": "스텔라이브 christmas just makes me happy",
     "video_id": "UwtJiwxKfGU"
@@ -26,25 +30,25 @@
   "recent": [
    {
     "query": "리제 바니걸",
-    "searched_time": 1798675820,
+    "searched_time": 1798877401,
     "video_id": "SIBtVNjRois"
    },
    {
     "query": "스텔라이브 christmas just makes me happy",
-    "searched_time": 1798848690,
+    "searched_time": 1798877504,
     "video_id": "UwtJiwxKfGU"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1798848618,
+    "searched_time": 1798877427,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1798848642,
+    "searched_time": 1798877455,
     "video_id": "zQp6ZZAT6ew"
    }
   ],
-  "searched_time": 1798848690
+  "searched_time": 1798877504
  }
 }
