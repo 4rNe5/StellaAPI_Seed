@@ -1,6 +1,6 @@
 {
  "source": "https://stel-line.vercel.app/api/search/not_searched",
- "fetchedAt": "2027-01-01T20:14:25.481Z",
+ "fetchedAt": "2027-01-02T00:15:24.558Z",
  "data": {
   "all_songs": [
    {
@@ -31,20 +31,20 @@
    },
    {
     "query": "스텔라이브 christmas just makes me happy",
-    "searched_time": 1798819894,
+    "searched_time": 1798848690,
     "video_id": "UwtJiwxKfGU"
    },
    {
     "query": "스텔라이브 twinkle",
-    "searched_time": 1798819817,
+    "searched_time": 1798848618,
     "video_id": "WnCMBCpENio"
    },
    {
     "query": "시부키 모시모시",
-    "searched_time": 1798819842,
+    "searched_time": 1798848642,
     "video_id": "zQp6ZZAT6ew"
    }
   ],
-  "searched_time": 1798819894
+  "searched_time": 1798848690
  }
 }
