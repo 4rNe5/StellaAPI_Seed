@@ -685,7 +685,7 @@
       "noResults": false,
       "query": "시부키 모시모시",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:08:06.171Z"
+      "checkedAt": "2027-01-02T04:07:56.474Z"
     },
     "karaoke": {
       "tj": "52546",
@@ -1588,7 +1588,7 @@
       "noResults": false,
       "query": "리제 청록",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:10.934Z"
+      "checkedAt": "2027-01-02T04:08:04.027Z"
     },
     "karaoke": {
       "tj": "43112",
@@ -2494,7 +2494,7 @@
       "noResults": false,
       "query": "나나 deja vu",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:16.656Z"
+      "checkedAt": "2027-01-02T04:08:11.317Z"
     },
     "karaoke": {
       "tj": "23745",
@@ -3749,7 +3749,7 @@
       "noResults": false,
       "query": "후야 chewing luv",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:16.548Z"
+      "checkedAt": "2027-01-02T04:08:10.289Z"
     },
     "karaoke": {
       "tj": "51731",
@@ -4156,7 +4156,7 @@
       "noResults": false,
       "query": "히나 멜트",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:47.759Z"
+      "checkedAt": "2027-01-02T04:07:40.008Z"
     },
     "karaoke": {
       "tj": "26749",
@@ -5391,7 +5391,7 @@
       "noResults": false,
       "query": "시부키 나나 울려퍼져라",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:08:01.693Z"
+      "checkedAt": "2027-01-02T04:07:51.593Z"
     },
     "karaoke": {
       "tj": "52553",
@@ -5538,13 +5538,13 @@
       "privacy": "public"
     },
     "search": {
-      "status": "cover_only",
-      "rank": null,
-      "fallbackRank": 1,
+      "status": "visible",
+      "rank": 1,
+      "fallbackRank": null,
       "noResults": false,
       "query": "히나 사랑해줘",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:08:06.892Z"
+      "checkedAt": "2027-01-02T04:07:54.677Z"
     },
     "karaoke": {
       "tj": null,
@@ -5643,11 +5643,11 @@
     "search": {
       "status": "cover_only",
       "rank": null,
-      "fallbackRank": 2,
+      "fallbackRank": 1,
       "noResults": false,
       "query": "리제 프로포즈",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:10:24.820Z"
+      "checkedAt": "2027-01-02T04:08:01.384Z"
     },
     "karaoke": {
       "tj": null,
@@ -5693,12 +5693,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 6,
+      "rank": 1,
       "fallbackRank": null,
       "noResults": false,
       "query": "타비 소다팝",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:08:14.993Z"
+      "checkedAt": "2027-01-02T04:07:57.247Z"
     },
     "karaoke": {
       "tj": "88056",
@@ -6157,7 +6157,7 @@
       "noResults": false,
       "query": "리제 샨티",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:13.694Z"
+      "checkedAt": "2027-01-02T04:08:07.116Z"
     },
     "karaoke": {
       "tj": null,
@@ -6620,7 +6620,7 @@
       "noResults": false,
       "query": "나나 죽는게나아",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:08.492Z"
+      "checkedAt": "2027-01-02T04:07:59.665Z"
     },
     "karaoke": {
       "tj": "68803",
@@ -6975,12 +6975,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 2,
+      "rank": 1,
       "fallbackRank": null,
       "noResults": false,
       "query": "나나 summertime",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:56.067Z"
+      "checkedAt": "2027-01-02T04:07:49.179Z"
     },
     "karaoke": {
       "tj": null,
@@ -8415,7 +8415,7 @@
       "noResults": false,
       "query": "리코 래빗홀",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:14.517Z"
+      "checkedAt": "2027-01-02T04:08:08.201Z"
     },
     "karaoke": {
       "tj": "52520",
@@ -9747,7 +9747,7 @@
       "noResults": false,
       "query": "나나 신같네",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:53.062Z"
+      "checkedAt": "2027-01-02T04:07:45.792Z"
     },
     "karaoke": {
       "tj": "52678",
@@ -10255,7 +10255,7 @@
       "noResults": false,
       "query": "리제 끝나지않은노래",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:18.810Z"
+      "checkedAt": "2027-01-02T04:08:12.743Z"
     },
     "karaoke": null,
     "stelline": {
@@ -11311,12 +11311,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 1,
+      "rank": 2,
       "fallbackRank": null,
       "noResults": false,
       "query": "칸나 푸른보석과어린용",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:50.831Z"
+      "checkedAt": "2027-01-02T04:07:43.464Z"
     },
     "karaoke": {
       "tj": null,
@@ -11924,7 +11924,7 @@
       "noResults": false,
       "query": "칸나 역광",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:11.617Z"
+      "checkedAt": "2027-01-02T04:08:05.372Z"
     },
     "karaoke": {
       "tj": "68868",
@@ -12883,7 +12883,7 @@
       "noResults": false,
       "query": "리제 선잠",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:50.817Z"
+      "checkedAt": "2027-01-02T04:07:43.110Z"
     },
     "karaoke": {
       "tj": "68961",
@@ -12930,7 +12930,7 @@
       "noResults": false,
       "query": "스텔라이브 milky way",
       "source": "KR",
-      "checkedAt": "2027-01-01T04:08:09.347Z"
+      "checkedAt": "2027-01-02T04:08:01.892Z"
     },
     "karaoke": {
       "tj": "86060",
@@ -12977,7 +12977,7 @@
       "noResults": false,
       "query": "스텔라이브 starry way",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:47.967Z"
+      "checkedAt": "2027-01-02T04:07:40.174Z"
     },
     "karaoke": {
       "tj": "86334",
@@ -13276,12 +13276,12 @@
     },
     "search": {
       "status": "visible",
-      "rank": 8,
+      "rank": 7,
       "fallbackRank": null,
       "noResults": false,
       "query": "유니 내꺼 하는 법",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:07:53.722Z"
+      "checkedAt": "2027-01-02T04:07:46.491Z"
     },
     "karaoke": null,
     "stelline": null
@@ -14994,7 +14994,7 @@
       "noResults": false,
       "query": "칸나 Cookie",
       "source": "KR",
-      "checkedAt": "2027-01-01T20:08:00.761Z"
+      "checkedAt": "2027-01-02T04:07:52.220Z"
     },
     "karaoke": {
       "tj": "82076",
